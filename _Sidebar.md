@@ -7,3 +7,5 @@
 - [Discussões](https://github.com/danifilho/Mestrado_ICMC/wiki/Registro-das-discussoes)
 - [Política de documentação](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao)
 - [Trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados)
+
+- [O que conta como interação?](https://github.com/danifilho/Mestrado_ICMC/wiki/O-que-conta-como-interacao)

@@ -31,3 +31,5 @@ Novas conversas devem ser incorporadas explicitamente à Wiki; este registro nã
 ## Trabalhos relacionados
 
 - [Fundamentação e trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados) — texto incluído em 13/11/2026.
+
+- [O que conta como interação?](https://github.com/danifilho/Mestrado_ICMC/wiki/O-que-conta-como-interacao)
