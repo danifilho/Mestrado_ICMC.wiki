@@ -1,0 +1,29 @@
+# Registro das discussões
+
+## 12 de novembro de 2026 — Pilotos 3 e 4
+
+Fonte: conversa **Análise crítica de interações**, identificador `6ac42a67-ec4c-83e8-9771-b6819d1deeb9`, e pacotes experimentais originais preservados localmente.
+
+Pergunta: padrões de transformação compartilhados permitem uma assinatura de interações, e sua organização hierárquica tem valor explicativo ou preditivo?
+
+Conclusão do piloto 3: o perfil contém informação útil para reconhecer famílias matemáticas, especialmente sob mudança de saturação. A árvore não superou o perfil e seu resumo não codifica integralmente a topologia.
+
+Conclusão do piloto 4: dentro do catálogo oferecido, composições corretas foram recuperadas e ajudaram a prever células retidas. Sobreposição favoreceu índices compartilhados. A árvore original de componentes permaneceu instável e diferentes árvores podem ser observacionalmente equivalentes.
+
+Decisão documental: preservar o ajuste principal e a análise posterior de otimização separadamente; não apresentar classificação, recuperação de composição e identificação biológica como conclusões equivalentes.
+
+A discussão de novidade e literatura não foi auditada nesta consolidação. Os resultados dos pilotos não demonstram ineditismo, causalidade ou mecanismo biológico.
+
+## Modelo para próximas entradas
+
+- Data e fonte:
+- Pergunta e hipótese:
+- Decisão ou desenho proposto:
+- Testes efetivamente executados:
+- Evidências e commit:
+- Conclusão e limites:
+- Pendências:
+
+## 12 de novembro de 2026 — Padrão permanente de documentação
+
+O pesquisador solicitou páginas dedicadas, datas, detalhes relevantes e citação de fontes para as discussões do mestrado. Registrado na [política de documentação](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao) e em `AGENTS.md`. Fonte: instrução direta no chat de documentação dos pilotos. A publicação da Wiki não implica monitoramento automático de outros chats.
