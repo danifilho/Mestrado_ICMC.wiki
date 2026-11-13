@@ -27,3 +27,7 @@ Novas conversas devem ser incorporadas explicitamente à Wiki; este registro nã
 ## Governança
 
 - [Política de documentação, fontes e datas](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao) — estabelecida em 12/11/2026.
+
+## Trabalhos relacionados
+
+- [Fundamentação e trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados) — texto incluído em 13/11/2026.

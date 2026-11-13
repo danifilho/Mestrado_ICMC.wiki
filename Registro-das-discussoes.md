@@ -27,3 +27,7 @@ A discussão de novidade e literatura não foi auditada nesta consolidação. Os
 ## 12 de novembro de 2026 — Padrão permanente de documentação
 
 O pesquisador solicitou páginas dedicadas, datas, detalhes relevantes e citação de fontes para as discussões do mestrado. Registrado na [política de documentação](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao) e em `AGENTS.md`. Fonte: instrução direta no chat de documentação dos pilotos. A publicação da Wiki não implica monitoramento automático de outros chats.
+
+## 13 de novembro de 2026 — Trabalhos relacionados
+
+Publicado o [texto de trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados) fornecido pelo pesquisador, com as cinco referências bibliográficas e a formulação do objeto da investigação. Conteúdo preservado; não houve nova verificação bibliográfica nesta atualização.
