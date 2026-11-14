@@ -9,3 +9,6 @@
 - [Trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados)
 
 - [O que conta como interação?](https://github.com/danifilho/Mestrado_ICMC/wiki/O-que-conta-como-interacao)
+
+- [Catálogo bibliográfico: revistas, DOI e citações](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico)
+- [Geometria, difusão e epistasia de ordem superior — 14/11/2026](https://github.com/danifilho/Mestrado_ICMC/wiki/Geometria-difusao-e-epistasia-superior)

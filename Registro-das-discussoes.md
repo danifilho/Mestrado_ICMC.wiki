@@ -28,6 +28,10 @@ A discussão de novidade e literatura não foi auditada nesta consolidação. Os
 
 O pesquisador solicitou páginas dedicadas, datas, detalhes relevantes e citação de fontes para as discussões do mestrado. Registrado na [política de documentação](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao) e em `AGENTS.md`. Fonte: instrução direta no chat de documentação dos pilotos. A publicação da Wiki não implica monitoramento automático de outros chats.
 
+## Foco atual — 12/11/2026
+
+[Geometria dos padrões de interação sob transformações](https://github.com/danifilho/Mestrado_ICMC/wiki/Foco-atual-geometria-das-interacoes): estudar a organização multidimensional e como ela muda sob transformações. A árvore é uma representação candidata, sem pressupor assinatura única ou identificação biológica. Decisão registrada a pedido do pesquisador; nenhum novo experimento foi executado neste registro.
+
 ## 13 de novembro de 2026 — Trabalhos relacionados
 
 Publicado o [texto de trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados) fornecido pelo pesquisador, com as cinco referências bibliográficas e a formulação do objeto da investigação. Conteúdo preservado; não houve nova verificação bibliográfica nesta atualização.
@@ -43,3 +47,7 @@ Registrada a [revisão dirigida sobre o que conta como interação](https://gith
 ### 13/11/2026 — Esclarecimento sobre proximidade
 
 Acrescentadas à página O que conta como interação as definições de proximidade em Costanzo e Eble, a comparação empírica de medidas em Deshpande et al. (2013) e uma proposta explicitamente não validada de transferência para perfis de componentes de interação. Correção motivada pela observação do pesquisador de que a resposta anterior deixava a questão em aberto.
+
+## 14/11/2026 — Literatura fundacional e catálogo bibliográfico
+
+Registrada a discussão de geometria por difusão, representações hierárquicas e epistasia de ordem superior em [página dedicada](https://github.com/danifilho/Mestrado_ICMC/wiki/Geometria-difusao-e-epistasia-superior). Criado [catálogo de 17 artigos](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico) com veículo, DOI, contagem OpenAlex, versão e ressalvas. Metadados conferidos via API; isso não equivale à leitura integral de todos os textos. Otwinowski já estava registrado. Não foram executados testes.

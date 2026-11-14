@@ -28,8 +28,15 @@ Novas conversas devem ser incorporadas explicitamente à Wiki; este registro nã
 
 - [Política de documentação, fontes e datas](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao) — estabelecida em 12/11/2026.
 
+## Foco atual — 12/11/2026
+
+[Geometria dos padrões de interação sob transformações](https://github.com/danifilho/Mestrado_ICMC/wiki/Foco-atual-geometria-das-interacoes): estudar a organização multidimensional e como ela muda sob transformações. A árvore é uma representação candidata, sem pressupor assinatura única ou identificação biológica. Decisão registrada a pedido do pesquisador; nenhum novo experimento foi executado neste registro.
+
 ## Trabalhos relacionados
 
 - [Fundamentação e trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados) — texto incluído em 13/11/2026.
 
 - [O que conta como interação?](https://github.com/danifilho/Mestrado_ICMC/wiki/O-que-conta-como-interacao)
+
+- [Catálogo bibliográfico: revistas, DOI e citações](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico)
+- [Geometria, difusão e epistasia de ordem superior — 14/11/2026](https://github.com/danifilho/Mestrado_ICMC/wiki/Geometria-difusao-e-epistasia-superior)
