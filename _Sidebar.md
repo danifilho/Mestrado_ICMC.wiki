@@ -12,3 +12,5 @@
 
 - [Catálogo bibliográfico: revistas, DOI e citações](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico)
 - [Geometria, difusão e epistasia de ordem superior — 14/11/2026](https://github.com/danifilho/Mestrado_ICMC/wiki/Geometria-difusao-e-epistasia-superior)
+
+- [Algoritmo — procedimento candidato](https://github.com/danifilho/Mestrado_ICMC/wiki/Algoritmo)
