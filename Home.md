@@ -42,3 +42,5 @@ Novas conversas devem ser incorporadas explicitamente à Wiki; este registro nã
 - [Geometria, difusão e epistasia de ordem superior — 14/11/2026](https://github.com/danifilho/Mestrado_ICMC/wiki/Geometria-difusao-e-epistasia-superior)
 
 - [Algoritmo — procedimento candidato](https://github.com/danifilho/Mestrado_ICMC/wiki/Algoritmo)
+
+- [Drosophila: IF × iRF e Tabela S1](https://github.com/danifilho/Mestrado_ICMC/wiki/Drosophila-IF-iRF-Tabela-S1) — comparação exploratória, figuras e métodos; 17/11/2026.
