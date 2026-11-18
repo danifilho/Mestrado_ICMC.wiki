@@ -4,11 +4,11 @@ Registro das discussões, hipóteses, experimentos e decisões do projeto.
 
 ## Pilotos documentados
 
-- [Piloto 3: assinaturas de interações](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-3)
-- [Piloto 4: recuperação, previsão e estabilidade](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-4)
-- [Catálogo de testes e evidências](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-de-testes)
-- [Reprodução e rastreabilidade](https://github.com/danifilho/Mestrado_ICMC/wiki/Reproducao-e-rastreabilidade)
-- [Registro das discussões](https://github.com/danifilho/Mestrado_ICMC/wiki/Registro-das-discussoes)
+- [Piloto 3: assinaturas de interações](Piloto-3.md)
+- [Piloto 4: recuperação, previsão e estabilidade](Piloto-4.md)
+- [Catálogo de testes e evidências](Catalogo-de-testes.md)
+- [Reprodução e rastreabilidade](Reproducao-e-rastreabilidade.md)
+- [Registro das discussões](Registro-das-discussoes.md)
 
 ## Questão central
 
@@ -26,21 +26,23 @@ Novas conversas devem ser incorporadas explicitamente à Wiki; este registro nã
 
 ## Governança
 
-- [Política de documentação, fontes e datas](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao) — estabelecida em 12/11/2026.
+- [Política de documentação, fontes e datas](Politica-de-documentacao.md) — estabelecida em 12/11/2026.
 
 ## Foco atual — 12/11/2026
 
-[Geometria dos padrões de interação sob transformações](https://github.com/danifilho/Mestrado_ICMC/wiki/Foco-atual-geometria-das-interacoes): estudar a organização multidimensional e como ela muda sob transformações. A árvore é uma representação candidata, sem pressupor assinatura única ou identificação biológica. Decisão registrada a pedido do pesquisador; nenhum novo experimento foi executado neste registro.
+[Geometria dos padrões de interação sob transformações](Foco-atual-geometria-das-interacoes.md): estudar a organização multidimensional e como ela muda sob transformações. A árvore é uma representação candidata, sem pressupor assinatura única ou identificação biológica. Decisão registrada a pedido do pesquisador; nenhum novo experimento foi executado neste registro.
 
 ## Trabalhos relacionados
 
-- [Fundamentação e trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados) — texto incluído em 13/11/2026.
+- [Fundamentação e trabalhos relacionados](Trabalhos-relacionados.md) — texto incluído em 13/11/2026.
 
-- [O que conta como interação?](https://github.com/danifilho/Mestrado_ICMC/wiki/O-que-conta-como-interacao)
+- [O que conta como interação?](O-que-conta-como-interacao.md)
 
-- [Catálogo bibliográfico: revistas, DOI e citações](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico)
-- [Geometria, difusão e epistasia de ordem superior — 14/11/2026](https://github.com/danifilho/Mestrado_ICMC/wiki/Geometria-difusao-e-epistasia-superior)
+- [Catálogo bibliográfico: revistas, DOI e citações](Catalogo-bibliografico.md)
+- [Geometria, difusão e epistasia de ordem superior — 14/11/2026](Geometria-difusao-e-epistasia-superior.md)
 
-- [Algoritmo — procedimento candidato](https://github.com/danifilho/Mestrado_ICMC/wiki/Algoritmo)
+- [Algoritmo — procedimento candidato](Algoritmo.md)
 
 - [Drosophila: IF × iRF e Tabela S1](https://github.com/danifilho/Mestrado_ICMC/wiki/Drosophila-IF-iRF-Tabela-S1) — comparação exploratória, figuras e métodos; 17/11/2026.
+
+- [Drosophila S1 — guia detalhado das cinco figuras](Drosophila-S1-Guia-das-figuras)

@@ -1,18 +1,20 @@
-[Início](https://github.com/danifilho/Mestrado_ICMC/wiki/Home)
+[Início](Home.md)
 
-- [Piloto 3](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-3)
-- [Piloto 4](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-4)
-- [Catálogo de testes](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-de-testes)
-- [Reprodução](https://github.com/danifilho/Mestrado_ICMC/wiki/Reproducao-e-rastreabilidade)
-- [Discussões](https://github.com/danifilho/Mestrado_ICMC/wiki/Registro-das-discussoes)
-- [Política de documentação](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao)
-- [Trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados)
+- [Piloto 3](Piloto-3.md)
+- [Piloto 4](Piloto-4.md)
+- [Catálogo de testes](Catalogo-de-testes.md)
+- [Reprodução](Reproducao-e-rastreabilidade.md)
+- [Discussões](Registro-das-discussoes.md)
+- [Política de documentação](Politica-de-documentacao.md)
+- [Trabalhos relacionados](Trabalhos-relacionados.md)
 
-- [O que conta como interação?](https://github.com/danifilho/Mestrado_ICMC/wiki/O-que-conta-como-interacao)
+- [O que conta como interação?](O-que-conta-como-interacao.md)
 
-- [Catálogo bibliográfico: revistas, DOI e citações](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico)
-- [Geometria, difusão e epistasia de ordem superior — 14/11/2026](https://github.com/danifilho/Mestrado_ICMC/wiki/Geometria-difusao-e-epistasia-superior)
+- [Catálogo bibliográfico: revistas, DOI e citações](Catalogo-bibliografico.md)
+- [Geometria, difusão e epistasia de ordem superior — 14/11/2026](Geometria-difusao-e-epistasia-superior.md)
 
-- [Algoritmo — procedimento candidato](https://github.com/danifilho/Mestrado_ICMC/wiki/Algoritmo)
+- [Algoritmo — procedimento candidato](Algoritmo.md)
 
 - [Drosophila: IF × iRF e Tabela S1](https://github.com/danifilho/Mestrado_ICMC/wiki/Drosophila-IF-iRF-Tabela-S1) — comparação exploratória, figuras e métodos; 17/11/2026.
+
+- [Drosophila S1 — guia detalhado das cinco figuras](Drosophila-S1-Guia-das-figuras)

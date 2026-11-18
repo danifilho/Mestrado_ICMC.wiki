@@ -26,15 +26,15 @@ A discussão de novidade e literatura não foi auditada nesta consolidação. Os
 
 ## 12 de novembro de 2026 — Padrão permanente de documentação
 
-O pesquisador solicitou páginas dedicadas, datas, detalhes relevantes e citação de fontes para as discussões do mestrado. Registrado na [política de documentação](https://github.com/danifilho/Mestrado_ICMC/wiki/Politica-de-documentacao) e em `AGENTS.md`. Fonte: instrução direta no chat de documentação dos pilotos. A publicação da Wiki não implica monitoramento automático de outros chats.
+O pesquisador solicitou páginas dedicadas, datas, detalhes relevantes e citação de fontes para as discussões do mestrado. Registrado na [política de documentação](Politica-de-documentacao.md) e em `AGENTS.md`. Fonte: instrução direta no chat de documentação dos pilotos. A publicação da Wiki não implica monitoramento automático de outros chats.
 
 ## Foco atual — 12/11/2026
 
-[Geometria dos padrões de interação sob transformações](https://github.com/danifilho/Mestrado_ICMC/wiki/Foco-atual-geometria-das-interacoes): estudar a organização multidimensional e como ela muda sob transformações. A árvore é uma representação candidata, sem pressupor assinatura única ou identificação biológica. Decisão registrada a pedido do pesquisador; nenhum novo experimento foi executado neste registro.
+[Geometria dos padrões de interação sob transformações](Foco-atual-geometria-das-interacoes.md): estudar a organização multidimensional e como ela muda sob transformações. A árvore é uma representação candidata, sem pressupor assinatura única ou identificação biológica. Decisão registrada a pedido do pesquisador; nenhum novo experimento foi executado neste registro.
 
 ## 13 de novembro de 2026 — Trabalhos relacionados
 
-Publicado o [texto de trabalhos relacionados](https://github.com/danifilho/Mestrado_ICMC/wiki/Trabalhos-relacionados) fornecido pelo pesquisador, com as cinco referências bibliográficas e a formulação do objeto da investigação. Conteúdo preservado; não houve nova verificação bibliográfica nesta atualização.
+Publicado o [texto de trabalhos relacionados](Trabalhos-relacionados.md) fornecido pelo pesquisador, com as cinco referências bibliográficas e a formulação do objeto da investigação. Conteúdo preservado; não houve nova verificação bibliográfica nesta atualização.
 
 ### 13 de novembro de 2026 — Substituição do texto de trabalhos relacionados
 
@@ -42,7 +42,7 @@ A pedido do pesquisador, a página Trabalhos relacionados foi substituída pela 
 
 ## 13 de novembro de 2026 — Definição de interação e adaptação metodológica
 
-Registrada a [revisão dirigida sobre o que conta como interação](https://github.com/danifilho/Mestrado_ICMC/wiki/O-que-conta-como-interacao), com exemplo didático, distinção entre componente, detecção e interpretação biológica, métodos dos trabalhos anteriores e proposta de visualização. Fontes e alcance da consulta estão na página. Não houve novo experimento; as escolhas metodológicas permanecem propostas para discussão.
+Registrada a [revisão dirigida sobre o que conta como interação](O-que-conta-como-interacao.md), com exemplo didático, distinção entre componente, detecção e interpretação biológica, métodos dos trabalhos anteriores e proposta de visualização. Fontes e alcance da consulta estão na página. Não houve novo experimento; as escolhas metodológicas permanecem propostas para discussão.
 
 ### 13/11/2026 — Esclarecimento sobre proximidade
 
@@ -50,12 +50,19 @@ Acrescentadas à página O que conta como interação as definições de proximi
 
 ## 14/11/2026 — Literatura fundacional e catálogo bibliográfico
 
-Registrada a discussão de geometria por difusão, representações hierárquicas e epistasia de ordem superior em [página dedicada](https://github.com/danifilho/Mestrado_ICMC/wiki/Geometria-difusao-e-epistasia-superior). Criado [catálogo de 17 artigos](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico) com veículo, DOI, contagem OpenAlex, versão e ressalvas. Metadados conferidos via API; isso não equivale à leitura integral de todos os textos. Otwinowski já estava registrado. Não foram executados testes.
+Registrada a discussão de geometria por difusão, representações hierárquicas e epistasia de ordem superior em [página dedicada](Geometria-difusao-e-epistasia-superior.md). Criado [catálogo de 17 artigos](Catalogo-bibliografico.md) com veículo, DOI, contagem OpenAlex, versão e ressalvas. Metadados conferidos via API; isso não equivale à leitura integral de todos os textos. Otwinowski já estava registrado. Não foram executados testes.
 
 ## 14/11/2026 — Algoritmo: procedimento candidato
 
-Publicado em [Algoritmo](https://github.com/danifilho/Mestrado_ICMC/wiki/Algoritmo) o texto fornecido pelo pesquisador, com nove etapas: entrada, decomposição, superfícies, transformações, magnitude e forma, geometria, hierarquia, saída e avaliação. Texto e referências preservados. As alternativas e hipóteses permanecem identificadas como propostas; não houve novo experimento ou auditoria bibliográfica nesta publicação.
+Publicado em [Algoritmo](Algoritmo.md) o texto fornecido pelo pesquisador, com nove etapas: entrada, decomposição, superfícies, transformações, magnitude e forma, geometria, hierarquia, saída e avaliação. Texto e referências preservados. As alternativas e hipóteses permanecem identificadas como propostas; não houve novo experimento ou auditoria bibliográfica nesta publicação.
 
 ## 17/11/2026 — Comparação exploratória de detectores em Drosophila
 
 Publicada [página dedicada](https://github.com/danifilho/Mestrado_ICMC/wiki/Drosophila-IF-iRF-Tabela-S1) com os 20 pares da Tabela S1 como referência, incluindo quatro sem referência bibliográfica. Cinco figuras em tons de verde, métodos, resultados, limitações e dados rastreáveis. A análise reutiliza ajustes existentes; não houve novo treinamento. Registro autorizado pelo pesquisador.
+
+## 18/11/2026 — detalhamento da comparação Drosophila com a Tabela S1
+
+O pesquisador confirmou o escopo: somente o último teste baseado nos 20 pares da S1 do artigo iRF, com as cinco figuras verdes. Foram ampliadas a explicação da origem da referência e a distinção entre suporte bibliográfico original e recuperação nominal na nossa comparação. Publicados adaptadores, configurações, insumos, saídas e uma rotina de conferência; 115 rankings, Jaccard@10 e IC95% de AP verificados. Não houve novo treinamento. Figuras e avaliações bibliográficas anteriores ficaram fora desta publicação.
+
+- [Estudo](Drosophila-IF-iRF-Tabela-S1)
+- [Guia das cinco figuras e ligações ao código](Drosophila-S1-Guia-das-figuras)
