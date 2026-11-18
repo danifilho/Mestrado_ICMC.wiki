@@ -1,0 +1,12 @@
+#!/bin/bash --login
+#SBATCH --job-name=regint_testes
+#SBATCH --partition=general-short
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=4G
+#SBATCH --time=01:00:00
+#SBATCH --output=resultados/logs/slurm/%x_%j.out
+cd $SLURM_SUBMIT_DIR
+E=$SCRATCH/conda_envs/preditores
+export PATH=$E/bin:$PATH OMP_NUM_THREADS=1 ESTUDO_RAIZ=$PWD IRF2_LIB=$SCRATCH/bench_Rlib_irf2
+mkdir -p resultados/testes
+Rscript tests/test_irf_extrator.R

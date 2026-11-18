@@ -70,3 +70,20 @@ O pesquisador confirmou o escopo: somente o último teste baseado nos 20 pares d
 ## 18/11/2026 — revisão dos artigos de IF, iRF, RSRF e PRF
 
 A pedido do pesquisador, criada uma [página dedicada](Algoritmos-IF-iRF-RSRF-PRF) com definições operacionais, procedimentos de busca, desenhos experimentais, recortes numéricos e limites dos resultados. Fontes primárias e versões identificadas; consulta do manuscrito IF TR237, iRF v4, RSRF teórico v2 e empírico v2, PRF v3. Tabelas numéricas conferidas nos PDFs. Exemplos didáticos identificados como elaboração própria; nenhuma nova execução. A revisão não presume equivalência entre prever, priorizar conjuntos e decompor efeitos funcionais.
+
+## 18/11/2026 — Regressão em Concrete e Airfoil: previsão e pares de IF × iRF
+
+**Pedido:** um estudo exploratório com duas perguntas: o desempenho preditivo de iRF, IF, RF e RSRF, e se IF e iRF apontam os mesmos pares.
+
+**Custo e escopo:**
+- **Projeção:** o piloto técnico de 17/11 projetou ~9.700 CPU-h para os cinco conjuntos do artigo do RSRF, contra um teto de 40.
+- **Escolha do pesquisador:** só Concrete e Airfoil, com o PRF incluído, grades compactas, 1/5 das árvores na seleção e EIM com 2.000 árvores.
+- **Execução:** completa no HPCC, com 30,9 CPU-h e nenhuma falha.
+
+**Resultados:**
+- **Concrete:** o PRF teve o menor erro.
+- **Airfoil:** os quatro melhores não se distinguiram.
+- **iRF:** errou mais nos dois, na configuração padrão.
+- **Pares:** IF e iRF concordaram pouco no top-3. A divergência entre métodos superou a variação dentro de cada um, e o iRF acompanhou o controle de importância individual.
+
+**Publicação:** a [página dedicada](Regressao-Concrete-Airfoil-IF-iRF-RSRF-PRF), com proveniência e caracterização dos dados, etapas com o código de cada uma, sete figuras explicadas, tabelas e limitações. Os artefatos estão em `assets/regressao-interacoes-v1/`. O código não foi commitado no repositório principal.

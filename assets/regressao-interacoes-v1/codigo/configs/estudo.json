@@ -1,0 +1,154 @@
+{
+ "_nota": "Configuração do estudo comparacao_regressao_interacoes_v1. Proposta em 17/11/2026 antes de qualquer ajuste aos dados; reduzida em 18/11/2026 por decisão do pesquisador, só com base nos tempos do piloto (DECISOES.md D15); congelada em configs/congelamento.json.",
+ "conjuntos": [
+  "concrete",
+  "airfoil"
+ ],
+ "particoes": {
+  "semente": 2026,
+  "folds_externos": 5,
+  "repeticoes": 2,
+  "folds_internos": 3,
+  "unidade": "grupo (linhas com o mesmo vetor X no Concrete; configuração experimental (angle, length, velocity, thickness) no Airfoil; linha nos demais)"
+ },
+ "sementes_algoritmo": {
+  "principal": 2026,
+  "estabilidade_extras": [
+   2027,
+   2028
+  ]
+ },
+ "estabilidade": {
+  "particao_designada": {
+   "repeticao": 1,
+   "fold": 1
+  },
+  "subamostras": 20,
+  "fracao_grupos": 0.8,
+  "semente": 3026
+ },
+ "metodos": {
+  "media": {
+   "grade": [
+    {}
+   ]
+  },
+  "rf": {
+   "num_trees": 500,
+   "min_node_size": 5,
+   "replace": true,
+   "grade_mtry": "compacta: {1, ceil(p/2), p}",
+   "fonte": "Blum et al., tabela 17; data_examples_nestedcv/rf/ncv_ranger.R; grade reduzida aos extremos e ao ponto médio da grade dos autores (D15)"
+  },
+  "if": {
+   "num_trees": 500,
+   "min_node_size": 5,
+   "replace": true,
+   "num_trees_eim": 2000,
+   "grade_npairs": [
+    1,
+    10,
+    50
+   ],
+   "fonte": "Blum et al., tabela 17; data_examples_nestedcv/intf/ncv_intf.R; EIM com os padrões do pacote (20.000 árvores); grade compacta {1, 10, 50} da grade dos autores; EIM com 2.000 árvores em vez de 20.000 (D15)"
+  },
+  "rsrf": {
+   "num_trees": 100,
+   "min_node_size": 5,
+   "replace": true,
+   "rsrf_width": 30,
+   "rsrf_depth": 2,
+   "grade_mtry": "compacta: {1, ceil(p/2), p}",
+   "fonte": "Blum et al., tabela 17; data_examples_nestedcv/rsrf/ncv_rsrfnf.R (RSRF-NF, largura 30); grade compacta (D15)"
+  },
+  "irf": {
+   "n_iter": 5,
+   "ntree": 500,
+   "grade_k": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "n_bootstrap": 30,
+   "rit_depth": 5,
+   "rit_ntree": 100,
+   "rit_nchild": 2,
+   "faixas": [
+    "todas",
+    "superior",
+    "inferior"
+   ],
+   "faixa_principal": "todas",
+   "regra_faixas": "tercis do y do treino em que o iRF é ajustado (quantile type 7): superior = previsão da folha > Q(2/3); inferior = previsão da folha <= Q(1/3)",
+   "fonte": "Basu et al. 2018, SI S2.7; iRF 2.0.0 (R/iRF.R) com os padrões do pacote (rit.param depth 5, ntree 100, nchild 2; n.bootstrap 30; randomForest de regressão: 500 árvores, mtry = floor(p/3), nodesize 5)"
+  },
+  "controle_importancia": {
+   "base": "RF (mtry selecionado)",
+   "repeticoes_permutacao": 5,
+   "metrica": "aumento do MSE na validação interna",
+   "regra_pares": "soma dos postos individuais (1 = mais importante); desempate: menor posto mínimo; depois ordem das variáveis"
+  },
+  "controle_correlacao": {
+   "medida": "|Spearman| entre preditores no treino (sem a resposta)",
+   "agregacao_multicoluna": "máximo entre as colunas da variável"
+  },
+  "prf": {
+   "ntrees": 50,
+   "split_try": 10,
+   "t_try": 0.4,
+   "grade_max_interaction": "{1, 2, p}",
+   "grade_splits": [
+    30,
+    100
+   ],
+   "fonte": "Hiabu, Mammen & Meyer, arXiv:2012.14563v3: cinco parâmetros (§2.2); variantes rpf(max_interaction=1), rpf(max_interaction=2) e rpf sem restrição (Tabelas 3-4); ntrees = 50 (apêndice A.6); splits dentro da faixa da Tabela 6 (10..200; leitura da tabela não verbatim). split_try e t_try: padrões do pacote randomPlantedForest 0.2.1.9000 (commit 6d6375d, versão da época do arXiv v3). Grade compacta nossa: 3 x 2 = 6 configurações (D15)",
+   "pacote": "randomPlantedForest 0.2.1.9000 (6d6375d)",
+   "purify": false
+  }
+ },
+ "selecao": {
+  "metrica_interna": "RMSE médio nos 3 folds internos",
+  "desempate": "primeira configuração da grade"
+ },
+ "pares": {
+  "k_principal": 3,
+  "k_sensibilidade": 5,
+  "curva": "k = 1..N",
+  "agregacao_abalone_if": {
+   "principal": "máximo",
+   "sensibilidade": "média"
+  },
+  "irf_lista_principal": "pares retornados diretamente na faixa 'todas'",
+  "irf_projecao": "secundária: cada conjunto de ordem > 2 projetado nos seus pares; escore = máxima estabilidade entre os conjuntos que contêm o par",
+  "desempate": "estabilidade/escore decrescente; depois ordem lexicográfica dos índices das variáveis; sensibilidade: 2.000 desempates aleatórios na fronteira"
+ },
+ "inferencia_previsao": {
+  "principal": "t reamostrado corrigido (Nadeau & Bengio 2003) para a média das diferenças de RMSE entre 10 partições (5 x 2), fator (1/J + n_teste/n_treino)",
+  "secundaria": "dispersão por partição (mínimo e máximo)",
+  "nivel": 0.95,
+  "equivalencia": "nenhum limite prospectivo; não se declara equivalência"
+ },
+ "orcamento": {
+  "teto_cpu_h_alocadas": 40,
+  "por_tarefa": {
+   "cpus": 1,
+   "memoria_gb_max": 16,
+   "horas_max": 4
+  },
+  "fonte": "mesmo teto do estudo anterior autorizado (detectores_regulacao_drosophila_v1); não foi ampliado",
+  "saldo_inicio_execucao_cpu_h": 31.9,
+  "paralelismo": "arrays com até 180 tarefas simultâneas de 1 CPU (não muda o total de CPU-h)"
+ },
+ "conjuntos_especificados": [
+  "concrete",
+  "airfoil",
+  "abalone",
+  "robot",
+  "california"
+ ],
+ "regra_conjuntos": "os dois conjuntos de menor n (custo), regra fixada antes de qualquer resultado substantivo; Abalone, Robot e California ficam fora desta execução",
+ "fracao_arvores_interno": 0.2,
+ "regra_fracao_arvores": "na seleção interna todos os métodos usam 1/5 das árvores do ajuste final (RF/IF/iRF 100, RSRF 20, PRF 10); o ajuste externo usa o número integral"
+}

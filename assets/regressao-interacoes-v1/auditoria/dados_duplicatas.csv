@@ -1,0 +1,6 @@
+conjunto,n,linhas_em_duplicatas_completas,linhas_com_X_repetido,grupos,maior_grupo,grupos_com_respostas_diferentes
+concrete,1030,36,53,996,4,9
+airfoil,1503,0,0,1503,1,0
+abalone,4177,0,0,4177,1,0
+robot,8192,0,0,8192,1,0
+california,20640,0,0,20640,1,0

@@ -20,3 +20,5 @@
 - [Drosophila S1 — guia detalhado das cinco figuras](Drosophila-S1-Guia-das-figuras)
 
 - [IF, iRF, RSRF e PRF — métodos, definições e resultados dos artigos](Algoritmos-IF-iRF-RSRF-PRF)
+
+- [Regressão em Concrete e Airfoil: RF, IF, iRF, RSRF, PRF e pares IF × iRF](Regressao-Concrete-Airfoil-IF-iRF-RSRF-PRF) — 18/11/2026

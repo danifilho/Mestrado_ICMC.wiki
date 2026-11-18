@@ -1,0 +1,107 @@
+{
+ "concrete": {
+  "arquivo": "data/processed/particoes/concrete.json",
+  "sha256": "e5e10c4c0bc82929d52734d1b0abc0b5c6586bbd68454a1c5fcf8fa4b0d595c6",
+  "tamanhos_teste": [
+   206,
+   206,
+   206,
+   206,
+   206,
+   206,
+   206,
+   206,
+   206,
+   206
+  ],
+  "linhas_por_subamostra": [
+   654,
+   658,
+   655
+  ]
+ },
+ "airfoil": {
+  "arquivo": "data/processed/particoes/airfoil.json",
+  "sha256": "c682537ad24355d1c5fd1a258c4e7a50aac90f53a4ef5ce8e15c12a03e26f436",
+  "tamanhos_teste": [
+   302,
+   294,
+   305,
+   299,
+   303,
+   294,
+   312,
+   298,
+   298,
+   301
+  ],
+  "linhas_por_subamostra": [
+   967,
+   959,
+   969
+  ]
+ },
+ "abalone": {
+  "arquivo": "data/processed/particoes/abalone.json",
+  "sha256": "2e30be575ccc61953343490de643230f3b60a8b0cff8323bf9ed2743c57c162e",
+  "tamanhos_teste": [
+   835,
+   836,
+   835,
+   836,
+   835,
+   835,
+   836,
+   835,
+   836,
+   835
+  ],
+  "linhas_por_subamostra": [
+   2674,
+   2674,
+   2674
+  ]
+ },
+ "robot": {
+  "arquivo": "data/processed/particoes/robot.json",
+  "sha256": "5f45ca5533d25c26586246c15140c7621e9b52ca4109396046f36cde4c91392b",
+  "tamanhos_teste": [
+   1638,
+   1639,
+   1638,
+   1639,
+   1638,
+   1638,
+   1639,
+   1638,
+   1639,
+   1638
+  ],
+  "linhas_por_subamostra": [
+   5243,
+   5243,
+   5243
+  ]
+ },
+ "california": {
+  "arquivo": "data/processed/particoes/california.json",
+  "sha256": "492064e546d26e4a271ab91994ca6a867ba3fe7a2886fa03c7a05a6986f29fa2",
+  "tamanhos_teste": [
+   4128,
+   4128,
+   4128,
+   4128,
+   4128,
+   4128,
+   4128,
+   4128,
+   4128,
+   4128
+  ],
+  "linhas_por_subamostra": [
+   13210,
+   13210,
+   13210
+  ]
+ }
+}

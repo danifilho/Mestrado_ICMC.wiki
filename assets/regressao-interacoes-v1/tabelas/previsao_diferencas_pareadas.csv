@@ -1,0 +1,121 @@
+conjunto,metodo_a,metodo_b,metrica,diferenca_media_a_menos_b,ep_corrigido,ic95_inf,ic95_sup,dif_min,dif_max,n_particoes,particoes_a_menor,leitura
+concrete,media,rf,rmse,11.708843964013395,0.7768448885931295,9.951498734855853,13.466189193170937,9.80427402568084,13.797682347664672,10,0.0,a > b nesta avaliação
+concrete,media,rf,mae,9.91244526599777,0.5440680136626214,8.681677911811068,11.143212620184471,8.733579621122288,11.323358610221987,10,0.0,a > b nesta avaliação
+concrete,media,rf,dif_erro_quadratico_obs_rep1,255.3341418731652,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,rf,dif_erro_quadratico_obs_rep2,253.20056575713357,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,if,rmse,11.736192267958106,0.7219202417770935,10.10309522201269,13.369289313903522,10.048728108736803,13.641764138829513,10,0.0,a > b nesta avaliação
+concrete,media,if,mae,9.925511403649473,0.5185559060125531,8.75245644652288,11.098566360776067,8.794207365062697,11.227364971135067,10,0.0,a > b nesta avaliação
+concrete,media,if,dif_erro_quadratico_obs_rep1,255.5946058524999,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,if,dif_erro_quadratico_obs_rep2,253.63944474718346,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,rsrf,rmse,11.528548001188875,0.7203614351465977,9.898977220828142,13.158118781549609,9.990895153816332,13.412283662562594,10,0.0,a > b nesta avaliação
+concrete,media,rsrf,mae,9.781266414296066,0.5415554051890655,8.556182975365267,11.006349853226865,8.638036169401198,11.218662203135557,10,0.0,a > b nesta avaliação
+concrete,media,rsrf,dif_erro_quadratico_obs_rep1,253.38326564421803,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,rsrf,dif_erro_quadratico_obs_rep2,251.63910849286611,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,irf,rmse,11.449825699008048,0.7516331268202087,9.74951343733329,13.150137960682807,9.650392825109645,13.312037478984642,10,0.0,a > b nesta avaliação
+concrete,media,irf,mae,9.647281847940679,0.5656860390676417,8.36761112273725,10.926952573144108,8.44975165482061,10.99859070960731,10,0.0,a > b nesta avaliação
+concrete,media,irf,dif_erro_quadratico_obs_rep1,252.4301250863013,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,irf,dif_erro_quadratico_obs_rep2,250.9108373108246,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,prf,rmse,12.355959254768353,0.7406454054675403,10.680502945654977,14.031415563881728,10.81336658027237,14.307883067008687,10,0.0,a > b nesta avaliação
+concrete,media,prf,mae,10.383881991877804,0.5626568659797904,9.111063732272582,11.656700251483025,9.14412456793795,11.811475584740302,10,0.0,a > b nesta avaliação
+concrete,media,prf,dif_erro_quadratico_obs_rep1,260.2031489861076,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,media,prf,dif_erro_quadratico_obs_rep2,260.48540729060767,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rf,if,rmse,0.027348303944711105,0.09833455744004833,-0.19509991952438205,0.24979652741380426,-0.21445584359077063,0.26711970584455536,10,4.0,não foi demonstrada diferença nesta avaliação
+concrete,rf,if,mae,0.01306613765170539,0.07236466412041499,-0.15063410562582238,0.17676638092923316,-0.16382814849381822,0.17242725251404467,10,5.0,não foi demonstrada diferença nesta avaliação
+concrete,rf,if,dif_erro_quadratico_obs_rep1,0.2604639793347187,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rf,if,dif_erro_quadratico_obs_rep2,0.43887899004986874,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rf,rsrf,rmse,-0.18029596282452048,0.09657069538921056,-0.39875405312102447,0.0381621274719835,-0.38539868510207764,0.18662112813549214,10,9.0,não foi demonstrada diferença nesta avaliação
+concrete,rf,rsrf,mae,-0.13117885170170024,0.07293743270835147,-0.29617478754308635,0.03381708413968587,-0.32882299828662687,0.11727356307165859,10,9.0,não foi demonstrada diferença nesta avaliação
+concrete,rf,rsrf,dif_erro_quadratico_obs_rep1,-1.950876228947152,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rf,rsrf,dif_erro_quadratico_obs_rep2,-1.5614572642674531,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rf,irf,rmse,-0.25901826500534686,0.08698366746028964,-0.45578899140196005,-0.06224753860873364,-0.485644868680029,-0.04081038084249311,10,10.0,a < b nesta avaliação
+concrete,rf,irf,mae,-0.26516341805708926,0.05918830133851138,-0.3990566578871696,-0.1312701782270089,-0.40988972874754337,-0.06790970134401819,10,10.0,a < b nesta avaliação
+concrete,rf,irf,dif_erro_quadratico_obs_rep1,-2.9040167868638913,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rf,irf,dif_erro_quadratico_obs_rep2,-2.289728446309007,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rf,prf,rmse,0.6471152907549568,0.14368560817539205,0.3220758630219462,0.9721547184879673,0.33064758883317946,1.017130812109234,10,0.0,a > b nesta avaliação
+concrete,rf,prf,mae,0.4714367258800355,0.07505825422870155,0.30164315844525436,0.6412302933148166,0.2987997425986024,0.711223582277527,10,0.0,a > b nesta avaliação
+concrete,rf,prf,dif_erro_quadratico_obs_rep1,4.869007112942382,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rf,prf,dif_erro_quadratico_obs_rep2,7.284841533474111,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,if,rsrf,rmse,-0.2076442667692316,0.06705117313823947,-0.3593245583616703,-0.05596397517679283,-0.4081847808490915,-0.05783295492046925,10,10.0,a < b nesta avaliação
+concrete,if,rsrf,mae,-0.14424498935340563,0.05604647559595054,-0.27103092557551256,-0.01745905313129867,-0.2776683379908418,-0.00870276799951153,10,10.0,a < b nesta avaliação
+concrete,if,rsrf,dif_erro_quadratico_obs_rep1,-2.2113402082818707,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,if,rsrf,dif_erro_quadratico_obs_rep2,-2.0003362543173213,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,if,irf,rmse,-0.28636656895005796,0.06602080112991054,-0.4357159971234511,-0.13701714077666485,-0.4073355314841507,-0.051218627888290236,10,10.0,a < b nesta avaliação
+concrete,if,irf,mae,-0.27822955570879465,0.07734118173372112,-0.45318746395133247,-0.10327164746625683,-0.46376768258213685,-0.04306705328791649,10,10.0,a < b nesta avaliação
+concrete,if,irf,dif_erro_quadratico_obs_rep1,-3.16448076619861,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,if,irf,dif_erro_quadratico_obs_rep2,-2.7286074363588755,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,if,prf,rmse,0.6197669868102456,0.10512947565688281,0.3819475904259325,0.8575863831945586,0.25169339973720994,0.8212546084748125,10,0.0,a > b nesta avaliação
+concrete,if,prf,mae,0.4583705882283301,0.07752541885617131,0.28299590665957797,0.6337452697970822,0.26856274909013766,0.7360662303336287,10,0.0,a > b nesta avaliação
+concrete,if,prf,dif_erro_quadratico_obs_rep1,4.608543133607664,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,if,prf,dif_erro_quadratico_obs_rep2,6.845962543424243,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rsrf,irf,rmse,-0.07872230218082636,0.0918006936434721,-0.2863898988613815,0.1289452944997288,-0.3405023287066893,0.21273937515370722,10,8.0,não foi demonstrada diferença nesta avaliação
+concrete,rsrf,irf,mae,-0.133984566355389,0.09178593635714366,-0.341618779734972,0.07364964702419399,-0.4086139931397508,0.16593720441708282,10,8.0,não foi demonstrada diferença nesta avaliação
+concrete,rsrf,irf,dif_erro_quadratico_obs_rep1,-0.9531405579167397,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rsrf,irf,dif_erro_quadratico_obs_rep2,-0.7282711820415538,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rsrf,prf,rmse,0.8274112535794771,0.10410042021027631,0.5919197423446789,1.0629027648142753,0.47803935978688195,1.08521261151681,10,0.0,a > b nesta avaliação
+concrete,rsrf,prf,mae,0.6026155775817357,0.08162284842049929,0.4179718663747488,0.7872592887887225,0.5036456475839586,0.945070488038628,10,0.0,a > b nesta avaliação
+concrete,rsrf,prf,dif_erro_quadratico_obs_rep1,6.819883341889534,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,rsrf,prf,dif_erro_quadratico_obs_rep2,8.846298797741566,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,irf,prf,rmse,0.9061335557603037,0.09810785913228753,0.6841981594919186,1.1280689520286888,0.6590289312213606,1.162973755162727,10,0.0,a > b nesta avaliação
+concrete,irf,prf,mae,0.7366001439371248,0.057626148266940506,0.606240739867373,0.8669595480068766,0.5839183150328062,0.9122596407237094,10,0.0,a > b nesta avaliação
+concrete,irf,prf,dif_erro_quadratico_obs_rep1,7.773023899806274,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+concrete,irf,prf,dif_erro_quadratico_obs_rep2,9.574569979783117,,,,,,1030,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,rf,rmse,4.111622083853962,0.18396822683564118,3.6954570417801484,4.527787125927775,3.7072551291085576,4.702685847188857,10,0.0,a > b nesta avaliação
+airfoil,media,rf,mae,3.650248284217928,0.11321489602406233,3.3941383962353133,3.9063581722005423,3.3819655145425562,3.923648658707685,10,0.0,a > b nesta avaliação
+airfoil,media,rf,dif_erro_quadratico_obs_rep1,39.88263786849347,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,rf,dif_erro_quadratico_obs_rep2,40.24389672326687,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,if,rmse,4.23659159676823,0.12014924091740396,3.964795130815442,4.508388062721019,3.8382106448983135,4.540267849670461,10,0.0,a > b nesta avaliação
+airfoil,media,if,mae,3.763490213085376,0.09264781935970656,3.553906284898003,3.973074141272749,3.5251602413148246,3.98011106112016,10,0.0,a > b nesta avaliação
+airfoil,media,if,dif_erro_quadratico_obs_rep1,40.91593259542376,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,if,dif_erro_quadratico_obs_rep2,40.61984656290373,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,rsrf,rmse,4.166670502794476,0.15709828118118757,3.8112895007483854,4.522051504840567,3.792607870562418,4.583608412046534,10,0.0,a > b nesta avaliação
+airfoil,media,rsrf,mae,3.7007460657784508,0.10728113763527578,3.4580592718376755,3.943432859719226,3.414026619658263,4.029266961249547,10,0.0,a > b nesta avaliação
+airfoil,media,rsrf,dif_erro_quadratico_obs_rep1,40.51653897179603,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,rsrf,dif_erro_quadratico_obs_rep2,40.22060005091977,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,irf,rmse,3.079505471176126,0.1987909946086512,2.629808998811275,3.5292019435409765,2.5683808927180927,3.7372473585593755,10,0.0,a > b nesta avaliação
+airfoil,media,irf,mae,2.7050760240438736,0.14581049730255094,2.37522976315159,3.0349222849361572,2.4415115834419394,3.051275400914937,10,0.0,a > b nesta avaliação
+airfoil,media,irf,dif_erro_quadratico_obs_rep1,33.387479129929574,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,irf,dif_erro_quadratico_obs_rep2,32.609670316570636,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,prf,rmse,4.285836328028486,0.13537992044840208,3.9795856712795152,4.592086984777457,3.9393870596797904,4.6906804802205375,10,0.0,a > b nesta avaliação
+airfoil,media,prf,mae,3.7709509470027056,0.10836817932499541,3.5258050939172096,4.016096800088201,3.4873294789476157,4.027872170428733,10,0.0,a > b nesta avaliação
+airfoil,media,prf,dif_erro_quadratico_obs_rep1,41.078522210892416,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,media,prf,dif_erro_quadratico_obs_rep2,41.034456726078524,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rf,if,rmse,0.12496951291426858,0.10037481234243288,-0.10209408779630197,0.35203311362483913,-0.2617483918393626,0.361918789859188,10,2.0,não foi demonstrada diferença nesta avaliação
+airfoil,rf,if,mae,0.11324192886744824,0.0634084248771583,-0.030197893653711422,0.25668175138860794,-0.1288132728685918,0.24921257291571752,10,1.0,não foi demonstrada diferença nesta avaliação
+airfoil,rf,if,dif_erro_quadratico_obs_rep1,1.0332947269302926,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rf,if,dif_erro_quadratico_obs_rep2,0.3759498396368572,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rf,rsrf,rmse,0.055048418940514,0.08173406381849656,-0.12984687897567204,0.23994371685670002,-0.2543505248833662,0.20063468235455195,10,3.0,não foi demonstrada diferença nesta avaliação
+airfoil,rf,rsrf,mae,0.050497781560522426,0.0632182817544042,-0.0925119073335316,0.19350747045457645,-0.08832516096517629,0.23249928641740603,10,4.0,não foi demonstrada diferença nesta avaliação
+airfoil,rf,rsrf,dif_erro_quadratico_obs_rep1,0.6339011033025558,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rf,rsrf,dif_erro_quadratico_obs_rep2,-0.02329667234710427,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rf,irf,rmse,-1.0321166126778363,0.22161715483113975,-1.533449446890445,-0.5307837784652276,-1.767139941610251,-0.5907039392558802,10,10.0,a < b nesta avaliação
+airfoil,rf,irf,mae,-0.945172260174054,0.16921645376665606,-1.3279664731350644,-0.5623780472130435,-1.4821370752657455,-0.5736095098234948,10,10.0,a < b nesta avaliação
+airfoil,rf,irf,dif_erro_quadratico_obs_rep1,-6.495158738563901,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rf,irf,dif_erro_quadratico_obs_rep2,-7.634226406696234,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rf,prf,rmse,0.1742142441745243,0.11497470613385012,-0.08587661085320986,0.43430509920225846,-0.012005366968319553,0.5589982044915152,10,2.0,não foi demonstrada diferença nesta avaliação
+airfoil,rf,prf,mae,0.12070266278477845,0.05831543986125276,-0.01121602720234191,0.2526213527718988,-0.0013831901571226268,0.2969736822242903,10,1.0,não foi demonstrada diferença nesta avaliação
+airfoil,rf,prf,dif_erro_quadratico_obs_rep1,1.195884342398945,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rf,prf,dif_erro_quadratico_obs_rep2,0.790560002811656,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,if,rsrf,rmse,-0.0699210939737546,0.058321648854827095,-0.20185382968016327,0.06201164173265408,-0.25082049315647303,0.04334056237607209,10,6.0,não foi demonstrada diferença nesta avaliação
+airfoil,if,rsrf,mae,-0.06274414730692582,0.0739213021215251,-0.22996575038863573,0.1044774557747841,-0.25279131643577224,0.08647688709280876,10,7.0,não foi demonstrada diferença nesta avaliação
+airfoil,if,rsrf,dif_erro_quadratico_obs_rep1,-0.3993936236277367,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,if,rsrf,dif_erro_quadratico_obs_rep2,-0.39924651198396144,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,if,irf,rmse,-1.1570861255921048,0.193698514661824,-1.5952626079685497,-0.7189096432156599,-1.5582565137347149,-0.5720910454474799,10,10.0,a < b nesta avaliação
+airfoil,if,irf,mae,-1.0584141890415022,0.15408940287294925,-1.4069886354704553,-0.7098397426125491,-1.372772371131076,-0.6088116160168682,10,10.0,a < b nesta avaliação
+airfoil,if,irf,dif_erro_quadratico_obs_rep1,-7.528453465494194,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,if,irf,dif_erro_quadratico_obs_rep2,-8.010176246333092,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,if,prf,rmse,0.049244731260255706,0.08612816761590082,-0.1455907200355528,0.24408018255606417,-0.14811913425362455,0.24974302487104305,10,5.0,não foi demonstrada diferença nesta avaliação
+airfoil,if,prf,mae,0.00746073391733022,0.04541933081433133,-0.0952849306163493,0.11020639845100974,-0.11134658384189056,0.12743008271146916,10,5.0,não foi demonstrada diferença nesta avaliação
+airfoil,if,prf,dif_erro_quadratico_obs_rep1,0.1625896154686526,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,if,prf,dif_erro_quadratico_obs_rep2,0.4146101631747987,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rsrf,irf,rmse,-1.08716503161835,0.18398222502175018,-1.503361739789137,-0.6709683234475633,-1.5127894167268847,-0.6040086569357701,10,10.0,a < b nesta avaliação
+airfoil,rsrf,irf,mae,-0.9956700417345765,0.16402115843554219,-1.3667116801491652,-0.6246284033199878,-1.4253678105783574,-0.590837353733614,10,10.0,a < b nesta avaliação
+airfoil,rsrf,irf,dif_erro_quadratico_obs_rep1,-7.129059841866456,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rsrf,irf,dif_erro_quadratico_obs_rep2,-7.610929734349129,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rsrf,prf,rmse,0.11916582523401029,0.11667205663974732,-0.14476470339851324,0.38309635386653385,-0.17477466421065158,0.44637338764729817,10,2.0,não foi demonstrada diferença nesta avaliação
+airfoil,rsrf,prf,mae,0.07020488122425603,0.0982777606587449,-0.1521148589991845,0.29252462144769653,-0.1600263095201131,0.3523490664072664,10,3.0,não foi demonstrada diferença nesta avaliação
+airfoil,rsrf,prf,dif_erro_quadratico_obs_rep1,0.5619832390963894,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,rsrf,prf,dif_erro_quadratico_obs_rep2,0.8138566751587601,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,irf,prf,rmse,1.2063308568523605,0.2235422154991708,0.7006432328606368,1.7120184808440841,0.6760686562092917,1.7551345746419313,10,0.0,a > b nesta avaliação
+airfoil,irf,prf,mae,1.0658749229588325,0.16371159758851755,0.6955335598316796,1.4362162860859853,0.6581578805058983,1.4807538851086228,10,0.0,a > b nesta avaliação
+airfoil,irf,prf,dif_erro_quadratico_obs_rep1,7.691043080962846,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)
+airfoil,irf,prf,dif_erro_quadratico_obs_rep2,8.42478640950789,,,,,,1503,,descritiva (observações de uma repetição; sem inferência)

@@ -1,0 +1,160 @@
+{
+ "concrete": {
+  "colunas": [
+   "cement",
+   "blast_furnace_slag",
+   "fly_ash",
+   "water",
+   "superplasticizer",
+   "coarse_aggregate",
+   "fine_aggregate",
+   "age"
+  ],
+  "variavel_original": {
+   "cement": "cement",
+   "blast_furnace_slag": "blast_furnace_slag",
+   "fly_ash": "fly_ash",
+   "water": "water",
+   "superplasticizer": "superplasticizer",
+   "coarse_aggregate": "coarse_aggregate",
+   "fine_aggregate": "fine_aggregate",
+   "age": "age"
+  },
+  "resposta": "strength",
+  "variaveis_originais": [
+   "cement",
+   "blast_furnace_slag",
+   "fly_ash",
+   "water",
+   "superplasticizer",
+   "coarse_aggregate",
+   "fine_aggregate",
+   "age"
+  ]
+ },
+ "airfoil": {
+  "colunas": [
+   "frequency",
+   "angle",
+   "length",
+   "velocity",
+   "thickness"
+  ],
+  "variavel_original": {
+   "frequency": "frequency",
+   "angle": "angle",
+   "length": "length",
+   "velocity": "velocity",
+   "thickness": "thickness"
+  },
+  "resposta": "pressure",
+  "variaveis_originais": [
+   "frequency",
+   "angle",
+   "length",
+   "velocity",
+   "thickness"
+  ]
+ },
+ "abalone": {
+  "colunas": [
+   "length",
+   "diameter",
+   "height",
+   "whole_weight",
+   "shucked_weight",
+   "cisvera_weight",
+   "shell_weight",
+   "male_col",
+   "female_col"
+  ],
+  "variavel_original": {
+   "length": "length",
+   "diameter": "diameter",
+   "height": "height",
+   "whole_weight": "whole_weight",
+   "shucked_weight": "shucked_weight",
+   "cisvera_weight": "cisvera_weight",
+   "shell_weight": "shell_weight",
+   "male_col": "sex",
+   "female_col": "sex"
+  },
+  "resposta": "rings",
+  "variaveis_originais": [
+   "length",
+   "diameter",
+   "height",
+   "whole_weight",
+   "shucked_weight",
+   "cisvera_weight",
+   "shell_weight",
+   "sex"
+  ]
+ },
+ "robot": {
+  "colunas": [
+   "theta1",
+   "theta2",
+   "theta3",
+   "theta4",
+   "theta5",
+   "theta6",
+   "theta7",
+   "theta8"
+  ],
+  "variavel_original": {
+   "theta1": "theta1",
+   "theta2": "theta2",
+   "theta3": "theta3",
+   "theta4": "theta4",
+   "theta5": "theta5",
+   "theta6": "theta6",
+   "theta7": "theta7",
+   "theta8": "theta8"
+  },
+  "resposta": "y",
+  "variaveis_originais": [
+   "theta1",
+   "theta2",
+   "theta3",
+   "theta4",
+   "theta5",
+   "theta6",
+   "theta7",
+   "theta8"
+  ]
+ },
+ "california": {
+  "colunas": [
+   "longitude",
+   "latitude",
+   "housingMedianAge",
+   "totalRooms",
+   "totalBedrooms",
+   "population",
+   "households",
+   "medianIncome"
+  ],
+  "variavel_original": {
+   "longitude": "longitude",
+   "latitude": "latitude",
+   "housingMedianAge": "housingMedianAge",
+   "totalRooms": "totalRooms",
+   "totalBedrooms": "totalBedrooms",
+   "population": "population",
+   "households": "households",
+   "medianIncome": "medianIncome"
+  },
+  "resposta": "medianHouseValueDiv",
+  "variaveis_originais": [
+   "longitude",
+   "latitude",
+   "housingMedianAge",
+   "totalRooms",
+   "totalBedrooms",
+   "population",
+   "households",
+   "medianIncome"
+  ]
+ }
+}

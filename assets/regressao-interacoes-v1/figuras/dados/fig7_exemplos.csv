@@ -1,0 +1,41 @@
+tipo,par,fa,fb,media,n
+compartilhado e estável,frequency×length,"(199.999, 630.0]","(0.024399999999999998, 0.0508]",123.04180165289257,121
+compartilhado e estável,frequency×length,"(199.999, 630.0]","(0.0508, 0.102]",129.64581538461536,65
+compartilhado e estável,frequency×length,"(199.999, 630.0]","(0.102, 0.152]",127.35291176470588,68
+compartilhado e estável,frequency×length,"(199.999, 630.0]","(0.152, 0.229]",128.39158333333333,72
+compartilhado e estável,frequency×length,"(199.999, 630.0]","(0.229, 0.305]",126.2395,42
+compartilhado e estável,frequency×length,"(630.0, 1250.0]","(0.024399999999999998, 0.0508]",128.82220212765958,94
+compartilhado e estável,frequency×length,"(630.0, 1250.0]","(0.0508, 0.102]",129.32246666666666,60
+compartilhado e estável,frequency×length,"(630.0, 1250.0]","(0.102, 0.152]",127.32362962962962,54
+compartilhado e estável,frequency×length,"(630.0, 1250.0]","(0.152, 0.229]",128.61198076923077,52
+compartilhado e estável,frequency×length,"(630.0, 1250.0]","(0.229, 0.305]",127.70263888888888,36
+compartilhado e estável,frequency×length,"(1250.0, 2500.0]","(0.024399999999999998, 0.0508]",128.6073090909091,110
+compartilhado e estável,frequency×length,"(1250.0, 2500.0]","(0.0508, 0.102]",126.0513275862069,58
+compartilhado e estável,frequency×length,"(1250.0, 2500.0]","(0.102, 0.152]",123.62862962962963,54
+compartilhado e estável,frequency×length,"(1250.0, 2500.0]","(0.152, 0.229]",123.6439074074074,54
+compartilhado e estável,frequency×length,"(1250.0, 2500.0]","(0.229, 0.305]",123.51458333333332,36
+compartilhado e estável,frequency×length,"(2500.0, 5000.0]","(0.024399999999999998, 0.0508]",127.61294444444445,108
+compartilhado e estável,frequency×length,"(2500.0, 5000.0]","(0.0508, 0.102]",121.09795833333334,48
+compartilhado e estável,frequency×length,"(2500.0, 5000.0]","(0.102, 0.152]",118.10307407407407,54
+compartilhado e estável,frequency×length,"(2500.0, 5000.0]","(0.152, 0.229]",119.9777962962963,54
+compartilhado e estável,frequency×length,"(2500.0, 5000.0]","(0.229, 0.305]",119.00736111111112,36
+compartilhado e estável,frequency×length,"(5000.0, 20000.0]","(0.024399999999999998, 0.0508]",126.10046341463413,82
+compartilhado e estável,frequency×length,"(5000.0, 20000.0]","(0.0508, 0.102]",119.01965625,32
+compartilhado e estável,frequency×length,"(5000.0, 20000.0]","(0.102, 0.152]",115.50578048780488,41
+compartilhado e estável,frequency×length,"(5000.0, 20000.0]","(0.152, 0.229]",115.10858823529412,34
+compartilhado e estável,frequency×length,"(5000.0, 20000.0]","(0.229, 0.305]",112.81723684210527,38
+priorizado de forma diferente,angle×length,"(-0.001, 4.0]","(0.024399999999999998, 0.0508]",131.08940206185568,97
+priorizado de forma diferente,angle×length,"(-0.001, 4.0]","(0.0508, 0.102]",128.04936538461538,104
+priorizado de forma diferente,angle×length,"(-0.001, 4.0]","(0.102, 0.152]",124.55050574712644,87
+priorizado de forma diferente,angle×length,"(-0.001, 4.0]","(0.152, 0.229]",123.90817441860464,172
+priorizado de forma diferente,angle×length,"(-0.001, 4.0]","(0.229, 0.305]",121.89999468085107,188
+priorizado de forma diferente,angle×length,"(4.0, 7.3]","(0.024399999999999998, 0.0508]",128.34170422535212,71
+priorizado de forma diferente,angle×length,"(4.0, 7.3]","(0.0508, 0.102]",131.11278787878788,33
+priorizado de forma diferente,angle×length,"(4.0, 7.3]","(0.102, 0.152]",124.61610227272728,88
+priorizado de forma diferente,angle×length,"(4.0, 7.3]","(0.152, 0.229]",124.35186170212766,94
+priorizado de forma diferente,angle×length,"(7.3, 12.3]","(0.024399999999999998, 0.0508]",127.93996062992126,127
+priorizado de forma diferente,angle×length,"(7.3, 12.3]","(0.0508, 0.102]",123.81002083333334,96
+priorizado de forma diferente,angle×length,"(7.3, 12.3]","(0.102, 0.152]",122.27965625,64
+priorizado de forma diferente,angle×length,"(12.3, 22.2]","(0.024399999999999998, 0.0508]",123.59216818181817,220
+priorizado de forma diferente,angle×length,"(12.3, 22.2]","(0.0508, 0.102]",119.63386666666666,30
+priorizado de forma diferente,angle×length,"(12.3, 22.2]","(0.102, 0.152]",115.5223125,32

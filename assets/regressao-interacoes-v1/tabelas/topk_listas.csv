@@ -1,0 +1,1057 @@
+conjunto,origem,variante,lista,k,n_retornados,disponivel,fronteira_empatada,pares
+concrete,externo,r1f1,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r1f1,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r1f1,irf,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f1,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f1,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,externo,r1f1,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f1,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r1f1,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r1f1,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r1f1,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×fine_aggregate
+concrete,externo,r1f1,irf,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f1,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f1,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f1,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f1,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,externo,r1f1,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r1f2,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r1f2,if_qual,3,28,True,False,blast_furnace_slag×coarse_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r1f2,irf,3,18,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f2,irf_superior,3,16,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f2,irf_inferior,3,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f2,irf_proj,3,25,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f2,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r1f2,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r1f2,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r1f2,if_qual,5,28,True,False,blast_furnace_slag×coarse_aggregate | blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | fly_ash×coarse_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r1f2,irf,5,18,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f2,irf_superior,5,16,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f2,irf_inferior,5,17,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f2,irf_proj,5,25,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f2,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,externo,r1f2,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r1f3,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r1f3,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r1f3,irf,3,13,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f3,irf_superior,3,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f3,irf_inferior,3,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f3,irf_proj,3,16,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f3,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r1f3,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r1f3,if_quant,5,28,True,False,cement×blast_furnace_slag | cement×superplasticizer | cement×water | fly_ash×age | superplasticizer×age
+concrete,externo,r1f3,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate | water×fine_aggregate | water×superplasticizer
+concrete,externo,r1f3,irf,5,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f3,irf_superior,5,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f3,irf_inferior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f3,irf_proj,5,16,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f3,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | superplasticizer×age | water×age
+concrete,externo,r1f3,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r1f4,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,externo,r1f4,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r1f4,irf,3,8,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f4,irf_superior,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f4,irf_inferior,3,9,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,externo,r1f4,irf_proj,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f4,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r1f4,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r1f4,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r1f4,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | fly_ash×coarse_aggregate | fly_ash×superplasticizer | superplasticizer×fine_aggregate
+concrete,externo,r1f4,irf,5,8,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f4,irf_superior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f4,irf_inferior,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f4,irf_proj,5,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f4,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,externo,r1f4,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r1f5,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,externo,r1f5,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r1f5,irf,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f5,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f5,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,externo,r1f5,irf_proj,3,18,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r1f5,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r1f5,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r1f5,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r1f5,if_qual,5,28,True,False,blast_furnace_slag×coarse_aggregate | blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate | water×fine_aggregate
+concrete,externo,r1f5,irf,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f5,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f5,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f5,irf_proj,5,18,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r1f5,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,externo,r1f5,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r2f1,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r2f1,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | fly_ash×superplasticizer | superplasticizer×fine_aggregate
+concrete,externo,r2f1,irf,3,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f1,irf_superior,3,8,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f1,irf_inferior,3,8,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f1,irf_proj,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f1,ctrl_importancia,3,28,True,True,cement×age | superplasticizer×age | water×age
+concrete,externo,r2f1,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r2f1,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | fly_ash×age | superplasticizer×age
+concrete,externo,r2f1,if_qual,5,28,True,False,blast_furnace_slag×coarse_aggregate | blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | fly_ash×superplasticizer | superplasticizer×fine_aggregate
+concrete,externo,r2f1,irf,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f1,irf_superior,5,8,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f1,irf_inferior,5,8,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water
+concrete,externo,r2f1,irf_proj,5,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f1,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,externo,r2f1,ctrl_correlacao,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r2f2,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r2f2,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r2f2,irf,3,7,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,externo,r2f2,irf_superior,3,8,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,externo,r2f2,irf_inferior,3,8,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,externo,r2f2,irf_proj,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f2,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r2f2,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r2f2,if_quant,5,28,True,False,blast_furnace_slag×water | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r2f2,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×blast_furnace_slag | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,externo,r2f2,irf,5,7,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f2,irf_superior,5,8,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f2,irf_inferior,5,8,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f2,irf_proj,5,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f2,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,externo,r2f2,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r2f3,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r2f3,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r2f3,irf,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f3,irf_superior,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f3,irf_inferior,3,11,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,externo,r2f3,irf_proj,3,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f3,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r2f3,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r2f3,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r2f3,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | fly_ash×water | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,externo,r2f3,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f3,irf_superior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f3,irf_inferior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f3,irf_proj,5,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f3,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,externo,r2f3,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r2f4,if_quant,3,28,True,False,cement×age | cement×superplasticizer | superplasticizer×age
+concrete,externo,r2f4,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r2f4,irf,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f4,irf_superior,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f4,irf_inferior,3,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f4,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f4,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r2f4,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r2f4,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | fly_ash×age | superplasticizer×age
+concrete,externo,r2f4,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | fly_ash×superplasticizer | superplasticizer×fine_aggregate | water×fine_aggregate
+concrete,externo,r2f4,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f4,irf_superior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f4,irf_inferior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f4,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f4,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,externo,r2f4,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,externo,r2f5,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,externo,r2f5,if_qual,3,28,True,False,blast_furnace_slag×coarse_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r2f5,irf,3,9,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,externo,r2f5,irf_superior,3,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f5,irf_inferior,3,7,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f5,irf_proj,3,13,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,externo,r2f5,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,externo,r2f5,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,externo,r2f5,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,externo,r2f5,if_qual,5,28,True,False,blast_furnace_slag×coarse_aggregate | blast_furnace_slag×fine_aggregate | blast_furnace_slag×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,externo,r2f5,irf,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f5,irf_superior,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f5,irf_inferior,5,7,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f5,irf_proj,5,13,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,externo,r2f5,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | superplasticizer×age | water×age
+concrete,externo,r2f5,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,semente2026,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,semente2026,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,semente2026,irf,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2026,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2026,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,semente2026,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2026,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,semente2026,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,semente2026,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,semente2026,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×fine_aggregate
+concrete,estabilidade,semente2026,irf,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2026,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2026,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2026,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2026,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,semente2026,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,semente2027,if_quant,3,28,True,False,cement×age | cement×superplasticizer | cement×water
+concrete,estabilidade,semente2027,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,semente2027,irf,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2027,irf_superior,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2027,irf_inferior,3,9,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,semente2027,irf_proj,3,16,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2027,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,semente2027,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,semente2027,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,semente2027,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,semente2027,irf,5,14,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2027,irf_superior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2027,irf_inferior,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2027,irf_proj,5,16,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2027,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,semente2027,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,semente2028,if_quant,3,28,True,False,cement×age | cement×superplasticizer | cement×water
+concrete,estabilidade,semente2028,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,semente2028,irf,3,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2028,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2028,irf_inferior,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2028,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,semente2028,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,semente2028,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,semente2028,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,semente2028,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,semente2028,irf,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2028,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2028,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2028,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,semente2028,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,semente2028,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub01,if_quant,3,28,True,False,cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub01,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub01,irf,3,12,True,True,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub01,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub01,irf_inferior,3,13,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub01,irf_proj,3,16,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub01,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub01,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub01,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub01,if_qual,5,28,True,False,cement×blast_furnace_slag | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub01,irf,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub01,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub01,irf_inferior,5,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub01,irf_proj,5,16,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub01,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub01,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub02,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub02,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub02,irf,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub02,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub02,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub02,irf_proj,3,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub02,ctrl_importancia,3,28,True,True,cement×age | superplasticizer×age | water×age
+concrete,estabilidade,sub02,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub02,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub02,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×blast_furnace_slag | cement×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub02,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub02,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub02,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub02,irf_proj,5,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub02,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub02,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub03,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,estabilidade,sub03,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub03,irf,3,13,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub03,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub03,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub03,irf_proj,3,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub03,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub03,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub03,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub03,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub03,irf,5,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub03,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub03,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub03,irf_proj,5,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub03,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub03,ctrl_correlacao,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub04,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,estabilidade,sub04,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub04,irf,3,9,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub04,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub04,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub04,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub04,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub04,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub04,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub04,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub04,irf,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub04,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub04,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub04,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub04,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub04,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub05,if_quant,3,28,True,False,cement×superplasticizer | superplasticizer×age | water×age
+concrete,estabilidade,sub05,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub05,irf,3,14,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub05,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub05,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub05,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub05,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub05,ctrl_correlacao,3,28,True,False,fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub05,if_quant,5,28,True,False,cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub05,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×fine_aggregate
+concrete,estabilidade,sub05,irf,5,14,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub05,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub05,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub05,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub05,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub05,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub06,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,estabilidade,sub06,if_qual,3,28,True,False,blast_furnace_slag×coarse_aggregate | blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate
+concrete,estabilidade,sub06,irf,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub06,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub06,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub06,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub06,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub06,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub06,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | fly_ash×age | superplasticizer×age
+concrete,estabilidade,sub06,if_qual,5,28,True,False,blast_furnace_slag×coarse_aggregate | blast_furnace_slag×fine_aggregate | cement×blast_furnace_slag | coarse_aggregate×fine_aggregate | superplasticizer×age
+concrete,estabilidade,sub06,irf,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub06,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub06,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub06,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub06,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub06,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub07,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub07,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub07,irf,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub07,irf_superior,3,13,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub07,irf_inferior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub07,irf_proj,3,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub07,ctrl_importancia,3,28,True,True,cement×age | superplasticizer×age | water×age
+concrete,estabilidade,sub07,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub07,if_quant,5,28,True,False,blast_furnace_slag×water | cement×age | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub07,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×blast_furnace_slag | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub07,irf,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub07,irf_superior,5,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub07,irf_inferior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub07,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub07,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub07,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub08,if_quant,3,28,True,False,cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub08,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub08,irf,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub08,irf_superior,3,13,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub08,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub08,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub08,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub08,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub08,if_quant,5,28,True,False,cement×blast_furnace_slag | cement×water | fly_ash×water | superplasticizer×age | water×age
+concrete,estabilidade,sub08,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub08,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub08,irf_superior,5,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub08,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub08,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub08,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub08,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub09,if_quant,3,28,True,False,cement×age | cement×superplasticizer | cement×water
+concrete,estabilidade,sub09,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub09,irf,3,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub09,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub09,irf_inferior,3,9,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub09,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub09,ctrl_importancia,3,28,True,True,cement×age | superplasticizer×age | water×age
+concrete,estabilidade,sub09,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub09,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | fly_ash×age | fly_ash×water
+concrete,estabilidade,sub09,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | blast_furnace_slag×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub09,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub09,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub09,irf_inferior,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub09,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub09,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub09,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub10,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,estabilidade,sub10,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub10,irf,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub10,irf_superior,3,13,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub10,irf_inferior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub10,irf_proj,3,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub10,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub10,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub10,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub10,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×blast_furnace_slag | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub10,irf,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub10,irf_superior,5,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub10,irf_inferior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub10,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub10,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub10,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub11,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub11,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub11,irf,3,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub11,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub11,irf_inferior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub11,irf_proj,3,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub11,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub11,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub11,if_quant,5,28,True,False,cement×blast_furnace_slag | cement×superplasticizer | cement×water | fly_ash×age | superplasticizer×age
+concrete,estabilidade,sub11,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | blast_furnace_slag×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub11,irf,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub11,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub11,irf_inferior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub11,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub11,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub11,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub12,if_quant,3,28,True,False,cement×blast_furnace_slag | cement×superplasticizer | cement×water
+concrete,estabilidade,sub12,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub12,irf,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub12,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub12,irf_inferior,3,9,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub12,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub12,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub12,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub12,if_quant,5,28,True,False,cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub12,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub12,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub12,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub12,irf_inferior,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub12,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub12,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub12,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub13,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,estabilidade,sub13,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age
+concrete,estabilidade,sub13,irf,3,14,True,True,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub13,irf_superior,3,12,True,True,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub13,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub13,irf_proj,3,15,True,True,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub13,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub13,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub13,if_quant,5,28,True,False,blast_furnace_slag×water | cement×age | cement×blast_furnace_slag | cement×water | superplasticizer×age
+concrete,estabilidade,sub13,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub13,irf,5,14,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub13,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub13,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub13,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub13,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub13,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub14,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub14,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub14,irf,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub14,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub14,irf_inferior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub14,irf_proj,3,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub14,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub14,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub14,if_quant,5,28,True,False,cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub14,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×blast_furnace_slag | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub14,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub14,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub14,irf_inferior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub14,irf_proj,5,17,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub14,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub14,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub15,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub15,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub15,irf,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub15,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub15,irf_inferior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub15,irf_proj,3,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub15,ctrl_importancia,3,28,True,True,cement×age | superplasticizer×age | water×age
+concrete,estabilidade,sub15,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub15,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | fly_ash×age | superplasticizer×age
+concrete,estabilidade,sub15,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | blast_furnace_slag×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub15,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub15,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub15,irf_inferior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water
+concrete,estabilidade,sub15,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub15,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub15,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | blast_furnace_slag×fine_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub16,if_quant,3,28,True,False,cement×age | cement×water | superplasticizer×age
+concrete,estabilidade,sub16,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub16,irf,3,12,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub16,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub16,irf_inferior,3,9,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub16,irf_proj,3,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub16,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub16,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub16,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub16,if_qual,5,28,True,False,cement×blast_furnace_slag | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub16,irf,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub16,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub16,irf_inferior,5,9,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub16,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub16,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub16,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub17,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub17,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub17,irf,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub17,irf_superior,3,10,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub17,irf_inferior,3,12,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub17,irf_proj,3,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub17,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub17,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub17,if_quant,5,28,True,False,cement×age | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub17,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub17,irf,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub17,irf_superior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub17,irf_inferior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub17,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub17,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub17,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub18,if_quant,3,28,True,False,cement×blast_furnace_slag | cement×superplasticizer | cement×water
+concrete,estabilidade,sub18,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub18,irf,3,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub18,irf_superior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub18,irf_inferior,3,10,True,True,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub18,irf_proj,3,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub18,ctrl_importancia,3,28,True,True,cement×age | superplasticizer×age | water×age
+concrete,estabilidade,sub18,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub18,if_quant,5,28,True,False,blast_furnace_slag×water | cement×blast_furnace_slag | cement×superplasticizer | cement×water | superplasticizer×fine_aggregate
+concrete,estabilidade,sub18,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×superplasticizer | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub18,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub18,irf_superior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub18,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub18,irf_proj,5,14,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub18,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub18,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub19,if_quant,3,28,True,False,cement×age | cement×superplasticizer | cement×water
+concrete,estabilidade,sub19,if_qual,3,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×fine_aggregate
+concrete,estabilidade,sub19,irf,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub19,irf_superior,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub19,irf_inferior,3,10,True,False,cement×age | cement×blast_furnace_slag | cement×water
+concrete,estabilidade,sub19,irf_proj,3,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub19,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub19,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub19,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub19,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub19,irf,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub19,irf_superior,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub19,irf_inferior,5,10,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub19,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub19,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub19,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+concrete,estabilidade,sub20,if_quant,3,28,True,False,cement×superplasticizer | cement×water | superplasticizer×age
+concrete,estabilidade,sub20,if_qual,3,28,True,False,coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub20,irf,3,11,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub20,irf_superior,3,13,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub20,irf_inferior,3,12,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub20,irf_proj,3,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag
+concrete,estabilidade,sub20,ctrl_importancia,3,28,True,True,blast_furnace_slag×age | cement×age | water×age
+concrete,estabilidade,sub20,ctrl_correlacao,3,28,True,False,cement×fly_ash | fly_ash×superplasticizer | water×superplasticizer
+concrete,estabilidade,sub20,if_quant,5,28,True,False,cement×age | cement×superplasticizer | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub20,if_qual,5,28,True,False,blast_furnace_slag×fine_aggregate | cement×blast_furnace_slag | coarse_aggregate×fine_aggregate | superplasticizer×age | superplasticizer×fine_aggregate
+concrete,estabilidade,sub20,irf,5,11,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub20,irf_superior,5,13,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub20,irf_inferior,5,12,True,False,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub20,irf_proj,5,15,True,True,blast_furnace_slag×age | cement×age | cement×blast_furnace_slag | cement×water | water×age
+concrete,estabilidade,sub20,ctrl_importancia,5,28,True,True,blast_furnace_slag×age | cement×age | cement×water | superplasticizer×age | water×age
+concrete,estabilidade,sub20,ctrl_correlacao,5,28,True,False,blast_furnace_slag×coarse_aggregate | cement×fly_ash | fly_ash×superplasticizer | water×fine_aggregate | water×superplasticizer
+airfoil,externo,r1f1,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,externo,r1f1,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r1f1,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f1,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f1,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f1,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f1,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r1f1,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r1f1,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,externo,r1f1,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r1f1,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f1,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f1,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f1,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f1,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r1f1,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,externo,r1f2,if_quant,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r1f2,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r1f2,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f2,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f2,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f2,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f2,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,externo,r1f2,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r1f2,if_quant,5,10,True,False,angle×thickness | frequency×angle | frequency×length | frequency×thickness | velocity×thickness
+airfoil,externo,r1f2,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r1f2,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f2,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f2,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f2,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f2,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r1f2,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,externo,r1f3,if_quant,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r1f3,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r1f3,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f3,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f3,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f3,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f3,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,externo,r1f3,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r1f3,if_quant,5,10,True,False,angle×thickness | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r1f3,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r1f3,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f3,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f3,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f3,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f3,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r1f3,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | angle×velocity | frequency×angle | frequency×thickness
+airfoil,externo,r1f4,if_quant,3,10,True,False,angle×thickness | frequency×length | frequency×thickness
+airfoil,externo,r1f4,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r1f4,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f4,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f4,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f4,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f4,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r1f4,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r1f4,if_quant,5,10,True,False,angle×thickness | frequency×angle | frequency×length | frequency×thickness | velocity×thickness
+airfoil,externo,r1f4,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r1f4,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f4,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f4,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f4,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f4,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r1f4,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,externo,r1f5,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,externo,r1f5,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r1f5,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f5,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f5,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f5,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,externo,r1f5,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,externo,r1f5,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r1f5,if_quant,5,10,True,False,angle×thickness | frequency×angle | frequency×length | frequency×thickness | velocity×thickness
+airfoil,externo,r1f5,if_qual,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,externo,r1f5,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f5,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f5,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f5,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r1f5,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r1f5,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | angle×velocity | frequency×angle | frequency×thickness
+airfoil,externo,r2f1,if_quant,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r2f1,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r2f1,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f1,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f1,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f1,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f1,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,externo,r2f1,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r2f1,if_quant,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r2f1,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r2f1,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f1,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f1,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f1,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f1,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r2f1,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,externo,r2f2,if_quant,3,10,True,False,angle×thickness | frequency×angle | frequency×length
+airfoil,externo,r2f2,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r2f2,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f2,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f2,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f2,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f2,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r2f2,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r2f2,if_quant,5,10,True,False,angle×thickness | frequency×angle | frequency×length | frequency×thickness | velocity×thickness
+airfoil,externo,r2f2,if_qual,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r2f2,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f2,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f2,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f2,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f2,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r2f2,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | length×thickness
+airfoil,externo,r2f3,if_quant,3,10,True,False,frequency×angle | frequency×length | length×thickness
+airfoil,externo,r2f3,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r2f3,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f3,irf_superior,3,5,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f3,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f3,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f3,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,externo,r2f3,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r2f3,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,externo,r2f3,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r2f3,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f3,irf_superior,5,5,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f3,irf_inferior,5,6,True,False,angle×length | frequency×angle | frequency×length | frequency×velocity | length×velocity
+airfoil,externo,r2f3,irf_proj,5,6,True,True,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f3,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r2f3,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | angle×velocity | frequency×angle | frequency×thickness
+airfoil,externo,r2f4,if_quant,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r2f4,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r2f4,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f4,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f4,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f4,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f4,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,externo,r2f4,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r2f4,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,externo,r2f4,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r2f4,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f4,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f4,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f4,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f4,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r2f4,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,externo,r2f5,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,externo,r2f5,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,externo,r2f5,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f5,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f5,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f5,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,externo,r2f5,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,externo,r2f5,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,externo,r2f5,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,externo,r2f5,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,externo,r2f5,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f5,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f5,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f5,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,externo,r2f5,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,externo,r2f5,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,semente2026,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,semente2026,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,semente2026,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2026,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2026,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2026,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2026,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,semente2026,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,semente2026,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,semente2026,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,semente2026,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2026,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2026,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2026,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2026,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,semente2026,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,semente2027,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,semente2027,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,semente2027,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2027,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2027,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2027,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2027,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,semente2027,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,semente2027,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,semente2027,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,semente2027,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2027,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2027,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2027,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2027,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,semente2027,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,semente2028,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,semente2028,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,semente2028,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2028,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2028,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2028,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,semente2028,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,semente2028,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,semente2028,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,semente2028,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,semente2028,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2028,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2028,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2028,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,semente2028,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,semente2028,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub01,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub01,if_qual,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub01,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub01,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub01,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub01,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub01,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub01,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub01,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub01,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub01,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub01,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub01,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub01,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub01,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub01,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub02,if_quant,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub02,if_qual,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub02,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub02,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub02,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub02,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub02,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub02,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub02,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub02,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub02,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub02,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub02,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub02,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub02,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub02,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | length×thickness
+airfoil,estabilidade,sub03,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub03,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub03,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub03,irf_superior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub03,irf_inferior,3,6,True,False,frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub03,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub03,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub03,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub03,if_quant,5,10,True,False,frequency×length | frequency×thickness | frequency×velocity | length×thickness | velocity×thickness
+airfoil,estabilidade,sub03,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub03,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub03,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub03,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub03,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub03,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub03,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | length×thickness
+airfoil,estabilidade,sub04,if_quant,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub04,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub04,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub04,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub04,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub04,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub04,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub04,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub04,if_quant,5,10,True,False,angle×thickness | frequency×angle | frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub04,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub04,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub04,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub04,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub04,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub04,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub04,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub05,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub05,if_qual,3,10,True,False,angle×length | frequency×length | frequency×thickness
+airfoil,estabilidade,sub05,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub05,irf_superior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub05,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub05,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub05,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub05,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub05,if_quant,5,10,True,False,angle×thickness | frequency×angle | frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub05,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub05,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub05,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub05,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub05,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub05,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub05,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | length×thickness
+airfoil,estabilidade,sub06,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub06,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub06,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub06,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub06,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub06,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub06,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub06,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub06,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub06,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub06,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub06,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub06,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub06,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub06,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub06,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub07,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub07,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub07,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub07,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub07,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub07,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub07,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub07,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub07,if_quant,5,10,True,False,angle×velocity | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub07,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub07,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub07,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub07,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub07,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub07,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub07,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub08,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub08,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub08,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub08,irf_superior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub08,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub08,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub08,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub08,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub08,if_quant,5,10,True,False,frequency×length | frequency×thickness | frequency×velocity | length×thickness | velocity×thickness
+airfoil,estabilidade,sub08,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub08,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub08,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub08,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub08,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub08,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub08,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub09,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub09,if_qual,3,10,True,False,angle×length | frequency×length | frequency×thickness
+airfoil,estabilidade,sub09,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub09,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub09,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub09,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub09,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub09,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub09,if_quant,5,10,True,False,angle×velocity | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub09,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub09,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub09,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub09,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub09,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub09,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub09,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | length×thickness
+airfoil,estabilidade,sub10,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub10,if_qual,3,10,True,False,angle×thickness | frequency×length | frequency×thickness
+airfoil,estabilidade,sub10,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub10,irf_superior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub10,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub10,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub10,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub10,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub10,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | velocity×thickness
+airfoil,estabilidade,sub10,if_qual,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub10,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub10,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub10,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub10,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub10,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub10,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub11,if_quant,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub11,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub11,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub11,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub11,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub11,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub11,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub11,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub11,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub11,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub11,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub11,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub11,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub11,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub11,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub11,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub12,if_quant,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub12,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub12,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub12,irf_superior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub12,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub12,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub12,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub12,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub12,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub12,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub12,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub12,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub12,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub12,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub12,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub12,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | length×thickness
+airfoil,estabilidade,sub13,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub13,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub13,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub13,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub13,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub13,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub13,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub13,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub13,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub13,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub13,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub13,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub13,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub13,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub13,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub13,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub14,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub14,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub14,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub14,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub14,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub14,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub14,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub14,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub14,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub14,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub14,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub14,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub14,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub14,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub14,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub14,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | length×thickness
+airfoil,estabilidade,sub15,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub15,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub15,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub15,irf_superior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub15,irf_inferior,3,6,True,False,frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub15,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub15,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub15,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub15,if_quant,5,10,True,False,angle×velocity | frequency×angle | frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub15,if_qual,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub15,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub15,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub15,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub15,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub15,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub15,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | length×thickness
+airfoil,estabilidade,sub16,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub16,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub16,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub16,irf_superior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub16,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub16,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub16,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub16,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub16,if_quant,5,10,True,False,frequency×angle | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub16,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub16,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub16,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub16,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub16,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub16,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub16,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub17,if_quant,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub17,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub17,irf,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub17,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub17,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub17,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub17,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub17,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub17,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub17,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub17,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub17,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub17,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub17,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub17,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub17,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | angle×velocity | frequency×angle | frequency×thickness
+airfoil,estabilidade,sub18,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub18,if_qual,3,10,True,False,angle×length | frequency×length | frequency×thickness
+airfoil,estabilidade,sub18,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub18,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub18,irf_inferior,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub18,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub18,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub18,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub18,if_quant,5,10,True,False,angle×velocity | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub18,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub18,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub18,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub18,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub18,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub18,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub18,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub19,if_quant,3,10,True,False,frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub19,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub19,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub19,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub19,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub19,irf_proj,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub19,ctrl_importancia,3,10,True,True,frequency×length | frequency×thickness | frequency×velocity
+airfoil,estabilidade,sub19,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub19,if_quant,5,10,True,False,angle×thickness | frequency×length | frequency×thickness | length×thickness | velocity×thickness
+airfoil,estabilidade,sub19,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub19,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub19,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub19,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub19,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub19,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub19,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | angle×velocity | frequency×angle | frequency×thickness
+airfoil,estabilidade,sub20,if_quant,3,10,True,False,frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub20,if_qual,3,10,True,False,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub20,irf,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub20,irf_superior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub20,irf_inferior,3,6,True,False,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub20,irf_proj,3,6,True,True,angle×length | frequency×angle | frequency×length
+airfoil,estabilidade,sub20,ctrl_importancia,3,10,True,True,frequency×angle | frequency×length | frequency×thickness
+airfoil,estabilidade,sub20,ctrl_correlacao,3,10,True,False,angle×length | angle×thickness | frequency×thickness
+airfoil,estabilidade,sub20,if_quant,5,10,True,False,angle×thickness | frequency×angle | frequency×length | frequency×thickness | velocity×thickness
+airfoil,estabilidade,sub20,if_qual,5,10,True,False,angle×length | frequency×angle | frequency×length | frequency×thickness | length×thickness
+airfoil,estabilidade,sub20,irf,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub20,irf_superior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub20,irf_inferior,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub20,irf_proj,5,6,True,False,angle×length | angle×velocity | frequency×angle | frequency×length | frequency×velocity
+airfoil,estabilidade,sub20,ctrl_importancia,5,10,True,True,frequency×angle | frequency×length | frequency×thickness | frequency×velocity | length×thickness
+airfoil,estabilidade,sub20,ctrl_correlacao,5,10,True,False,angle×length | angle×thickness | frequency×angle | frequency×thickness | frequency×velocity

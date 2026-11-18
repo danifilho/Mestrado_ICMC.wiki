@@ -1,0 +1,384 @@
+plano,conjunto,componente,cpu_h
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,rf_sel,0.05481666666666666
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,rf_final,0.003484575635775177
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,if_sel,23.176041445783135
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,if_final,2.2368852469976948
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,rsrf_sel,34.57781666666666
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,rsrf_final,2.4059755045958195
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,irf_sel,0.038016203920612925
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,irf_final_extr,0.18650124999999998
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,eim_externo,93.71146176485534
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,rf_imp_externo,0.012129305555555555
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,estab_if,162.13619750144764
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,estab_irf,0.32267774864234655
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",concrete,estab_rf,0.010788842636971534
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,rf_sel,0.06480729166666667
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,rf_final,0.007028167838027585
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,if_sel,39.402708403614454
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,if_final,3.8257292496977313
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,rsrf_sel,36.80574999999999
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,rsrf_final,3.991479689275969
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,irf_sel,0.03484082287099099
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,irf_final_extr,0.17890166666666668
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,eim_externo,117.33130467615247
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,rf_imp_externo,0.013135555555555557
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,estab_if,203.00239938429425
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,estab_irf,0.3095292231465663
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",airfoil,estab_rf,0.019494713922377317
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,rf_sel,0.15335249999999997
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,rf_final,0.009239247627366392
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,if_sel,107.69036261044177
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,if_final,10.501943070964055
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,rsrf_sel,177.30369374999995
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,rsrf_final,10.682269488942042
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,irf_sel,0.3938238363379906
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,irf_final_extr,2.79740375
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,eim_externo,298.2634864867632
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,rf_imp_externo,0.10261833333333333
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,estab_if,516.0447467336853
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,estab_irf,4.8399672607752375
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",abalone,estab_rf,0.042697860972346006
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,rf_sel,0.5921733333333333
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,rf_final,0.042607733956317013
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,if_sel,317.0061277710843
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,if_final,30.960999406375567
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,rsrf_sel,622.4509166666666
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,rsrf_final,44.59120280920822
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,irf_sel,1.1757864575986006
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,irf_final_extr,5.2059925
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,eim_externo,412.46977190989486
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,rf_imp_externo,0.16871138888888887
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,estab_if,713.6403503081459
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,estab_irf,9.007220806021094
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",robot,estab_rf,0.1360008392729386
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,rf_sel,1.0245733333333331
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,rf_final,0.07440318752595625
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,if_sel,706.0425
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,if_final,68.94619658036969
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,rsrf_sel,1712.4741999999999
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,rsrf_final,122.05866408907701
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,irf_sel,6.292621402437349
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,irf_final_extr,26.013705972222223
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,eim_externo,1100.689485300081
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,rf_imp_externo,0.4221554166666666
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,estab_if,1904.373322274963
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,estab_irf,45.00797757098482
+"P0 especificação (grades dos autores, 5x2, EIM 20.000, 20 subamostras)",california,estab_rf,0.2629987333956283
+"P1 grades compactas (3 config.), 5x2",concrete,rf_sel,0.020982023809523808
+"P1 grades compactas (3 config.), 5x2",concrete,rf_final,0.003946315313119053
+"P1 grades compactas (3 config.), 5x2",concrete,if_sel,1.1369378012048192
+"P1 grades compactas (3 config.), 5x2",concrete,if_final,0.4678962004125044
+"P1 grades compactas (3 config.), 5x2",concrete,rsrf_sel,12.851770238095234
+"P1 grades compactas (3 config.), 5x2",concrete,rsrf_final,2.281357755985342
+"P1 grades compactas (3 config.), 5x2",concrete,irf_sel,0.038016203920612925
+"P1 grades compactas (3 config.), 5x2",concrete,irf_final_extr,0.18650124999999998
+"P1 grades compactas (3 config.), 5x2",concrete,eim_externo,19.601916081179585
+"P1 grades compactas (3 config.), 5x2",concrete,rf_imp_externo,0.012129305555555555
+"P1 grades compactas (3 config.), 5x2",concrete,estab_if,33.914529528092906
+"P1 grades compactas (3 config.), 5x2",concrete,estab_irf,0.32267774864234655
+"P1 grades compactas (3 config.), 5x2",concrete,estab_rf,0.011897017862596839
+"P1 grades compactas (3 config.), 5x2",airfoil,rf_sel,0.038884375
+"P1 grades compactas (3 config.), 5x2",airfoil,rf_final,0.007028167838027585
+"P1 grades compactas (3 config.), 5x2",airfoil,if_sel,1.8441291465863454
+"P1 grades compactas (3 config.), 5x2",airfoil,if_final,0.7844419498035959
+"P1 grades compactas (3 config.), 5x2",airfoil,rsrf_sel,22.083449999999992
+"P1 grades compactas (3 config.), 5x2",airfoil,rsrf_final,3.991479689275969
+"P1 grades compactas (3 config.), 5x2",airfoil,irf_sel,0.03484082287099099
+"P1 grades compactas (3 config.), 5x2",airfoil,irf_final_extr,0.17890166666666668
+"P1 grades compactas (3 config.), 5x2",airfoil,eim_externo,24.05805309417356
+"P1 grades compactas (3 config.), 5x2",airfoil,rf_imp_externo,0.013135555555555557
+"P1 grades compactas (3 config.), 5x2",airfoil,estab_if,41.62437736554561
+"P1 grades compactas (3 config.), 5x2",airfoil,estab_irf,0.3095292231465663
+"P1 grades compactas (3 config.), 5x2",airfoil,estab_rf,0.019494713922377317
+"P1 grades compactas (3 config.), 5x2",abalone,rf_sel,0.05111749999999999
+"P1 grades compactas (3 config.), 5x2",abalone,rf_final,0.009239247627366392
+"P1 grades compactas (3 config.), 5x2",abalone,if_sel,4.860227488286479
+"P1 grades compactas (3 config.), 5x2",abalone,if_final,2.1215542591877776
+"P1 grades compactas (3 config.), 5x2",abalone,rsrf_sel,59.10123124999999
+"P1 grades compactas (3 config.), 5x2",abalone,rsrf_final,10.682269488942042
+"P1 grades compactas (3 config.), 5x2",abalone,irf_sel,0.3938238363379906
+"P1 grades compactas (3 config.), 5x2",abalone,irf_final_extr,2.79740375
+"P1 grades compactas (3 config.), 5x2",abalone,eim_externo,60.25381834964572
+"P1 grades compactas (3 config.), 5x2",abalone,rf_imp_externo,0.10261833333333333
+"P1 grades compactas (3 config.), 5x2",abalone,estab_if,104.24898735085473
+"P1 grades compactas (3 config.), 5x2",abalone,estab_irf,4.8399672607752375
+"P1 grades compactas (3 config.), 5x2",abalone,estab_rf,0.042697860972346006
+"P1 grades compactas (3 config.), 5x2",robot,rf_sel,0.21750880952380955
+"P1 grades compactas (3 config.), 5x2",robot,rf_final,0.03766667400068864
+"P1 grades compactas (3 config.), 5x2",robot,if_sel,14.124444327309233
+"P1 grades compactas (3 config.), 5x2",robot,if_final,6.222474692089199
+"P1 grades compactas (3 config.), 5x2",robot,rsrf_sel,228.98965654761903
+"P1 grades compactas (3 config.), 5x2",robot,rsrf_final,39.78760320093317
+"P1 grades compactas (3 config.), 5x2",robot,irf_sel,1.1757864575986006
+"P1 grades compactas (3 config.), 5x2",robot,irf_final_extr,5.2059925
+"P1 grades compactas (3 config.), 5x2",robot,eim_externo,82.89728258683431
+"P1 grades compactas (3 config.), 5x2",robot,rf_imp_externo,0.16871138888888887
+"P1 grades compactas (3 config.), 5x2",robot,estab_if,143.425894001719
+"P1 grades compactas (3 config.), 5x2",robot,estab_irf,9.007220806021094
+"P1 grades compactas (3 config.), 5x2",robot,estab_rf,0.1241422953794305
+"P1 grades compactas (3 config.), 5x2",california,rf_sel,0.3750711309523809
+"P1 grades compactas (3 config.), 5x2",california,rf_final,0.06448691966428499
+"P1 grades compactas (3 config.), 5x2",california,if_sel,31.500416666666663
+"P1 grades compactas (3 config.), 5x2",california,if_final,13.864067868286579
+"P1 grades compactas (3 config.), 5x2",california,rsrf_sel,631.1345803571428
+"P1 grades compactas (3 config.), 5x2",california,rsrf_final,110.08257701146823
+"P1 grades compactas (3 config.), 5x2",california,irf_sel,6.292621402437349
+"P1 grades compactas (3 config.), 5x2",california,irf_final_extr,26.013705972222223
+"P1 grades compactas (3 config.), 5x2",california,eim_externo,221.33249523519873
+"P1 grades compactas (3 config.), 5x2",california,rf_imp_externo,0.4221554166666666
+"P1 grades compactas (3 config.), 5x2",california,estab_if,382.9415152117578
+"P1 grades compactas (3 config.), 5x2",california,estab_irf,45.00797757098482
+"P1 grades compactas (3 config.), 5x2",california,estab_rf,0.2391996905276173
+P2 = P1 + 5x1 partições,concrete,rf_sel,0.010491011904761904
+P2 = P1 + 5x1 partições,concrete,rf_final,0.0019731576565595265
+P2 = P1 + 5x1 partições,concrete,if_sel,0.5684689006024096
+P2 = P1 + 5x1 partições,concrete,if_final,0.2339481002062522
+P2 = P1 + 5x1 partições,concrete,rsrf_sel,6.425885119047617
+P2 = P1 + 5x1 partições,concrete,rsrf_final,1.140678877992671
+P2 = P1 + 5x1 partições,concrete,irf_sel,0.019008101960306462
+P2 = P1 + 5x1 partições,concrete,irf_final_extr,0.09325062499999999
+P2 = P1 + 5x1 partições,concrete,eim_externo,9.800958040589792
+P2 = P1 + 5x1 partições,concrete,rf_imp_externo,0.006064652777777777
+P2 = P1 + 5x1 partições,concrete,estab_if,33.914529528092906
+P2 = P1 + 5x1 partições,concrete,estab_irf,0.32267774864234655
+P2 = P1 + 5x1 partições,concrete,estab_rf,0.011897017862596839
+P2 = P1 + 5x1 partições,airfoil,rf_sel,0.0194421875
+P2 = P1 + 5x1 partições,airfoil,rf_final,0.0035140839190137925
+P2 = P1 + 5x1 partições,airfoil,if_sel,0.9220645732931727
+P2 = P1 + 5x1 partições,airfoil,if_final,0.39222097490179797
+P2 = P1 + 5x1 partições,airfoil,rsrf_sel,11.041724999999996
+P2 = P1 + 5x1 partições,airfoil,rsrf_final,1.9957398446379846
+P2 = P1 + 5x1 partições,airfoil,irf_sel,0.017420411435495494
+P2 = P1 + 5x1 partições,airfoil,irf_final_extr,0.08945083333333334
+P2 = P1 + 5x1 partições,airfoil,eim_externo,12.02902654708678
+P2 = P1 + 5x1 partições,airfoil,rf_imp_externo,0.006567777777777778
+P2 = P1 + 5x1 partições,airfoil,estab_if,41.62437736554561
+P2 = P1 + 5x1 partições,airfoil,estab_irf,0.3095292231465663
+P2 = P1 + 5x1 partições,airfoil,estab_rf,0.019494713922377317
+P2 = P1 + 5x1 partições,abalone,rf_sel,0.025558749999999995
+P2 = P1 + 5x1 partições,abalone,rf_final,0.004619623813683196
+P2 = P1 + 5x1 partições,abalone,if_sel,2.4301137441432394
+P2 = P1 + 5x1 partições,abalone,if_final,1.0607771295938888
+P2 = P1 + 5x1 partições,abalone,rsrf_sel,29.550615624999995
+P2 = P1 + 5x1 partições,abalone,rsrf_final,5.341134744471021
+P2 = P1 + 5x1 partições,abalone,irf_sel,0.1969119181689953
+P2 = P1 + 5x1 partições,abalone,irf_final_extr,1.398701875
+P2 = P1 + 5x1 partições,abalone,eim_externo,30.12690917482286
+P2 = P1 + 5x1 partições,abalone,rf_imp_externo,0.05130916666666666
+P2 = P1 + 5x1 partições,abalone,estab_if,104.24898735085473
+P2 = P1 + 5x1 partições,abalone,estab_irf,4.8399672607752375
+P2 = P1 + 5x1 partições,abalone,estab_rf,0.042697860972346006
+P2 = P1 + 5x1 partições,robot,rf_sel,0.10875440476190477
+P2 = P1 + 5x1 partições,robot,rf_final,0.01883333700034432
+P2 = P1 + 5x1 partições,robot,if_sel,7.062222163654616
+P2 = P1 + 5x1 partições,robot,if_final,3.1112373460445997
+P2 = P1 + 5x1 partições,robot,rsrf_sel,114.49482827380952
+P2 = P1 + 5x1 partições,robot,rsrf_final,19.893801600466585
+P2 = P1 + 5x1 partições,robot,irf_sel,0.5878932287993003
+P2 = P1 + 5x1 partições,robot,irf_final_extr,2.60299625
+P2 = P1 + 5x1 partições,robot,eim_externo,41.448641293417154
+P2 = P1 + 5x1 partições,robot,rf_imp_externo,0.08435569444444443
+P2 = P1 + 5x1 partições,robot,estab_if,143.425894001719
+P2 = P1 + 5x1 partições,robot,estab_irf,9.007220806021094
+P2 = P1 + 5x1 partições,robot,estab_rf,0.1241422953794305
+P2 = P1 + 5x1 partições,california,rf_sel,0.18753556547619046
+P2 = P1 + 5x1 partições,california,rf_final,0.032243459832142496
+P2 = P1 + 5x1 partições,california,if_sel,15.750208333333331
+P2 = P1 + 5x1 partições,california,if_final,6.9320339341432895
+P2 = P1 + 5x1 partições,california,rsrf_sel,315.5672901785714
+P2 = P1 + 5x1 partições,california,rsrf_final,55.041288505734116
+P2 = P1 + 5x1 partições,california,irf_sel,3.1463107012186744
+P2 = P1 + 5x1 partições,california,irf_final_extr,13.006852986111111
+P2 = P1 + 5x1 partições,california,eim_externo,110.66624761759937
+P2 = P1 + 5x1 partições,california,rf_imp_externo,0.2110777083333333
+P2 = P1 + 5x1 partições,california,estab_if,382.9415152117578
+P2 = P1 + 5x1 partições,california,estab_irf,45.00797757098482
+P2 = P1 + 5x1 partições,california,estab_rf,0.2391996905276173
+P3 = P2 + árvores/5 na seleção interna,concrete,rf_sel,0.0020982023809523807
+P3 = P2 + árvores/5 na seleção interna,concrete,rf_final,0.0019731576565595265
+P3 = P2 + árvores/5 na seleção interna,concrete,if_sel,0.11369378012048191
+P3 = P2 + árvores/5 na seleção interna,concrete,if_final,0.2339481002062522
+P3 = P2 + árvores/5 na seleção interna,concrete,rsrf_sel,1.2851770238095235
+P3 = P2 + árvores/5 na seleção interna,concrete,rsrf_final,1.140678877992671
+P3 = P2 + árvores/5 na seleção interna,concrete,irf_sel,0.003801620392061293
+P3 = P2 + árvores/5 na seleção interna,concrete,irf_final_extr,0.09325062499999999
+P3 = P2 + árvores/5 na seleção interna,concrete,eim_externo,9.800958040589792
+P3 = P2 + árvores/5 na seleção interna,concrete,rf_imp_externo,0.006064652777777777
+P3 = P2 + árvores/5 na seleção interna,concrete,estab_if,33.914529528092906
+P3 = P2 + árvores/5 na seleção interna,concrete,estab_irf,0.32267774864234655
+P3 = P2 + árvores/5 na seleção interna,concrete,estab_rf,0.011897017862596839
+P3 = P2 + árvores/5 na seleção interna,airfoil,rf_sel,0.0038884375
+P3 = P2 + árvores/5 na seleção interna,airfoil,rf_final,0.0035140839190137925
+P3 = P2 + árvores/5 na seleção interna,airfoil,if_sel,0.18441291465863452
+P3 = P2 + árvores/5 na seleção interna,airfoil,if_final,0.39222097490179797
+P3 = P2 + árvores/5 na seleção interna,airfoil,rsrf_sel,2.2083449999999996
+P3 = P2 + árvores/5 na seleção interna,airfoil,rsrf_final,1.9957398446379846
+P3 = P2 + árvores/5 na seleção interna,airfoil,irf_sel,0.0034840822870990987
+P3 = P2 + árvores/5 na seleção interna,airfoil,irf_final_extr,0.08945083333333334
+P3 = P2 + árvores/5 na seleção interna,airfoil,eim_externo,12.02902654708678
+P3 = P2 + árvores/5 na seleção interna,airfoil,rf_imp_externo,0.006567777777777778
+P3 = P2 + árvores/5 na seleção interna,airfoil,estab_if,41.62437736554561
+P3 = P2 + árvores/5 na seleção interna,airfoil,estab_irf,0.3095292231465663
+P3 = P2 + árvores/5 na seleção interna,airfoil,estab_rf,0.019494713922377317
+P3 = P2 + árvores/5 na seleção interna,abalone,rf_sel,0.005111749999999999
+P3 = P2 + árvores/5 na seleção interna,abalone,rf_final,0.004619623813683196
+P3 = P2 + árvores/5 na seleção interna,abalone,if_sel,0.48602274882864793
+P3 = P2 + árvores/5 na seleção interna,abalone,if_final,1.0607771295938888
+P3 = P2 + árvores/5 na seleção interna,abalone,rsrf_sel,5.910123124999999
+P3 = P2 + árvores/5 na seleção interna,abalone,rsrf_final,5.341134744471021
+P3 = P2 + árvores/5 na seleção interna,abalone,irf_sel,0.03938238363379907
+P3 = P2 + árvores/5 na seleção interna,abalone,irf_final_extr,1.398701875
+P3 = P2 + árvores/5 na seleção interna,abalone,eim_externo,30.12690917482286
+P3 = P2 + árvores/5 na seleção interna,abalone,rf_imp_externo,0.05130916666666666
+P3 = P2 + árvores/5 na seleção interna,abalone,estab_if,104.24898735085473
+P3 = P2 + árvores/5 na seleção interna,abalone,estab_irf,4.8399672607752375
+P3 = P2 + árvores/5 na seleção interna,abalone,estab_rf,0.042697860972346006
+P3 = P2 + árvores/5 na seleção interna,robot,rf_sel,0.021750880952380956
+P3 = P2 + árvores/5 na seleção interna,robot,rf_final,0.01883333700034432
+P3 = P2 + árvores/5 na seleção interna,robot,if_sel,1.4124444327309233
+P3 = P2 + árvores/5 na seleção interna,robot,if_final,3.1112373460445997
+P3 = P2 + árvores/5 na seleção interna,robot,rsrf_sel,22.898965654761902
+P3 = P2 + árvores/5 na seleção interna,robot,rsrf_final,19.893801600466585
+P3 = P2 + árvores/5 na seleção interna,robot,irf_sel,0.11757864575986007
+P3 = P2 + árvores/5 na seleção interna,robot,irf_final_extr,2.60299625
+P3 = P2 + árvores/5 na seleção interna,robot,eim_externo,41.448641293417154
+P3 = P2 + árvores/5 na seleção interna,robot,rf_imp_externo,0.08435569444444443
+P3 = P2 + árvores/5 na seleção interna,robot,estab_if,143.425894001719
+P3 = P2 + árvores/5 na seleção interna,robot,estab_irf,9.007220806021094
+P3 = P2 + árvores/5 na seleção interna,robot,estab_rf,0.1241422953794305
+P3 = P2 + árvores/5 na seleção interna,california,rf_sel,0.0375071130952381
+P3 = P2 + árvores/5 na seleção interna,california,rf_final,0.032243459832142496
+P3 = P2 + árvores/5 na seleção interna,california,if_sel,3.1500416666666666
+P3 = P2 + árvores/5 na seleção interna,california,if_final,6.9320339341432895
+P3 = P2 + árvores/5 na seleção interna,california,rsrf_sel,63.11345803571428
+P3 = P2 + árvores/5 na seleção interna,california,rsrf_final,55.041288505734116
+P3 = P2 + árvores/5 na seleção interna,california,irf_sel,0.629262140243735
+P3 = P2 + árvores/5 na seleção interna,california,irf_final_extr,13.006852986111111
+P3 = P2 + árvores/5 na seleção interna,california,eim_externo,110.66624761759937
+P3 = P2 + árvores/5 na seleção interna,california,rf_imp_externo,0.2110777083333333
+P3 = P2 + árvores/5 na seleção interna,california,estab_if,382.9415152117578
+P3 = P2 + árvores/5 na seleção interna,california,estab_irf,45.00797757098482
+P3 = P2 + árvores/5 na seleção interna,california,estab_rf,0.2391996905276173
+P4 = P3 + EIM 2.000 árvores,concrete,rf_sel,0.0020982023809523807
+P4 = P3 + EIM 2.000 árvores,concrete,rf_final,0.0019731576565595265
+P4 = P3 + EIM 2.000 árvores,concrete,if_sel,0.11369378012048191
+P4 = P3 + EIM 2.000 árvores,concrete,if_final,0.2339481002062522
+P4 = P3 + EIM 2.000 árvores,concrete,rsrf_sel,1.2851770238095235
+P4 = P3 + EIM 2.000 árvores,concrete,rsrf_final,1.140678877992671
+P4 = P3 + EIM 2.000 árvores,concrete,irf_sel,0.003801620392061293
+P4 = P3 + EIM 2.000 árvores,concrete,irf_final_extr,0.09325062499999999
+P4 = P3 + EIM 2.000 árvores,concrete,eim_externo,0.9800958040589792
+P4 = P3 + EIM 2.000 árvores,concrete,rf_imp_externo,0.006064652777777777
+P4 = P3 + EIM 2.000 árvores,concrete,estab_if,3.3914529528092907
+P4 = P3 + EIM 2.000 árvores,concrete,estab_irf,0.32267774864234655
+P4 = P3 + EIM 2.000 árvores,concrete,estab_rf,0.011897017862596839
+P4 = P3 + EIM 2.000 árvores,airfoil,rf_sel,0.0038884375
+P4 = P3 + EIM 2.000 árvores,airfoil,rf_final,0.0035140839190137925
+P4 = P3 + EIM 2.000 árvores,airfoil,if_sel,0.18441291465863452
+P4 = P3 + EIM 2.000 árvores,airfoil,if_final,0.39222097490179797
+P4 = P3 + EIM 2.000 árvores,airfoil,rsrf_sel,2.2083449999999996
+P4 = P3 + EIM 2.000 árvores,airfoil,rsrf_final,1.9957398446379846
+P4 = P3 + EIM 2.000 árvores,airfoil,irf_sel,0.0034840822870990987
+P4 = P3 + EIM 2.000 árvores,airfoil,irf_final_extr,0.08945083333333334
+P4 = P3 + EIM 2.000 árvores,airfoil,eim_externo,1.2029026547086779
+P4 = P3 + EIM 2.000 árvores,airfoil,rf_imp_externo,0.006567777777777778
+P4 = P3 + EIM 2.000 árvores,airfoil,estab_if,4.162437736554562
+P4 = P3 + EIM 2.000 árvores,airfoil,estab_irf,0.3095292231465663
+P4 = P3 + EIM 2.000 árvores,airfoil,estab_rf,0.019494713922377317
+P4 = P3 + EIM 2.000 árvores,abalone,rf_sel,0.005111749999999999
+P4 = P3 + EIM 2.000 árvores,abalone,rf_final,0.004619623813683196
+P4 = P3 + EIM 2.000 árvores,abalone,if_sel,0.48602274882864793
+P4 = P3 + EIM 2.000 árvores,abalone,if_final,1.0607771295938888
+P4 = P3 + EIM 2.000 árvores,abalone,rsrf_sel,5.910123124999999
+P4 = P3 + EIM 2.000 árvores,abalone,rsrf_final,5.341134744471021
+P4 = P3 + EIM 2.000 árvores,abalone,irf_sel,0.03938238363379907
+P4 = P3 + EIM 2.000 árvores,abalone,irf_final_extr,1.398701875
+P4 = P3 + EIM 2.000 árvores,abalone,eim_externo,3.0126909174822853
+P4 = P3 + EIM 2.000 árvores,abalone,rf_imp_externo,0.05130916666666666
+P4 = P3 + EIM 2.000 árvores,abalone,estab_if,10.424898735085469
+P4 = P3 + EIM 2.000 árvores,abalone,estab_irf,4.8399672607752375
+P4 = P3 + EIM 2.000 árvores,abalone,estab_rf,0.042697860972346006
+P4 = P3 + EIM 2.000 árvores,robot,rf_sel,0.021750880952380956
+P4 = P3 + EIM 2.000 árvores,robot,rf_final,0.01883333700034432
+P4 = P3 + EIM 2.000 árvores,robot,if_sel,1.4124444327309233
+P4 = P3 + EIM 2.000 árvores,robot,if_final,3.1112373460445997
+P4 = P3 + EIM 2.000 árvores,robot,rsrf_sel,22.898965654761902
+P4 = P3 + EIM 2.000 árvores,robot,rsrf_final,19.893801600466585
+P4 = P3 + EIM 2.000 árvores,robot,irf_sel,0.11757864575986007
+P4 = P3 + EIM 2.000 árvores,robot,irf_final_extr,2.60299625
+P4 = P3 + EIM 2.000 árvores,robot,eim_externo,4.144864129341715
+P4 = P3 + EIM 2.000 árvores,robot,rf_imp_externo,0.08435569444444443
+P4 = P3 + EIM 2.000 árvores,robot,estab_if,14.342589400171901
+P4 = P3 + EIM 2.000 árvores,robot,estab_irf,9.007220806021094
+P4 = P3 + EIM 2.000 árvores,robot,estab_rf,0.1241422953794305
+P4 = P3 + EIM 2.000 árvores,california,rf_sel,0.0375071130952381
+P4 = P3 + EIM 2.000 árvores,california,rf_final,0.032243459832142496
+P4 = P3 + EIM 2.000 árvores,california,if_sel,3.1500416666666666
+P4 = P3 + EIM 2.000 árvores,california,if_final,6.9320339341432895
+P4 = P3 + EIM 2.000 árvores,california,rsrf_sel,63.11345803571428
+P4 = P3 + EIM 2.000 árvores,california,rsrf_final,55.041288505734116
+P4 = P3 + EIM 2.000 árvores,california,irf_sel,0.629262140243735
+P4 = P3 + EIM 2.000 árvores,california,irf_final_extr,13.006852986111111
+P4 = P3 + EIM 2.000 árvores,california,eim_externo,11.066624761759936
+P4 = P3 + EIM 2.000 árvores,california,rf_imp_externo,0.2110777083333333
+P4 = P3 + EIM 2.000 árvores,california,estab_if,38.29415152117578
+P4 = P3 + EIM 2.000 árvores,california,estab_irf,45.00797757098482
+P4 = P3 + EIM 2.000 árvores,california,estab_rf,0.2391996905276173
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,rf_sel,0.0020982023809523807
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,rf_final,0.0019731576565595265
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,if_sel,0.11369378012048191
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,if_final,0.2339481002062522
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,rsrf_sel,1.2851770238095235
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,rsrf_final,1.140678877992671
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,irf_sel,0.003801620392061293
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,irf_final_extr,0.09325062499999999
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,eim_externo,0.9800958040589792
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,rf_imp_externo,0.006064652777777777
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,estab_if,3.3914529528092907
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,estab_irf,0.32267774864234655
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,concrete,estab_rf,0.011897017862596839
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,rf_sel,0.0038884375
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,rf_final,0.0035140839190137925
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,if_sel,0.18441291465863452
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,if_final,0.39222097490179797
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,rsrf_sel,2.2083449999999996
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,rsrf_final,1.9957398446379846
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,irf_sel,0.0034840822870990987
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,irf_final_extr,0.08945083333333334
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,eim_externo,1.2029026547086779
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,rf_imp_externo,0.006567777777777778
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,estab_if,4.162437736554562
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,estab_irf,0.3095292231465663
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,airfoil,estab_rf,0.019494713922377317
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,rf_sel,0.005111749999999999
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,rf_final,0.004619623813683196
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,if_sel,0.48602274882864793
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,if_final,1.0607771295938888
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,rsrf_sel,5.910123124999999
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,rsrf_final,5.341134744471021
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,irf_sel,0.03938238363379907
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,irf_final_extr,1.398701875
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,eim_externo,3.0126909174822853
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,rf_imp_externo,0.05130916666666666
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,estab_if,10.424898735085469
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,estab_irf,4.8399672607752375
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,abalone,estab_rf,0.042697860972346006
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,rf_sel,0.021750880952380956
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,rf_final,0.01883333700034432
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,if_sel,1.4124444327309233
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,if_final,3.1112373460445997
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,irf_sel,0.11757864575986007
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,irf_final_extr,2.60299625
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,eim_externo,4.144864129341715
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,rf_imp_externo,0.08435569444444443
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,estab_if,14.342589400171901
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,estab_irf,9.007220806021094
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,robot,estab_rf,0.1241422953794305
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,california,rf_sel,0.0375071130952381
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,california,rf_final,0.032243459832142496
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,california,if_sel,3.1500416666666666
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,california,if_final,6.9320339341432895
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,california,irf_sel,0.629262140243735
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,california,irf_final_extr,13.006852986111111
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,california,eim_externo,11.066624761759936
+P5 = P4 + RSRF só em Concrete/Airfoil/Abalone + estabilidade sem California,california,rf_imp_externo,0.2110777083333333

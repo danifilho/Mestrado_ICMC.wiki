@@ -1,0 +1,53 @@
+conjunto,k,lista,tipo,variacao,jaccard_medio,n_comparacoes,n_listas_disponiveis,n_listas,jaccard_min,jaccard_max
+concrete,5,if_quant,dentro_do_metodo,subamostras,0.5880325814536341,190,20.0,20.0,,
+concrete,5,if_quant,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+concrete,5,if_qual,dentro_do_metodo,subamostras,0.6243107769423559,190,20.0,20.0,,
+concrete,5,if_qual,dentro_do_metodo,sementes,0.7777777777777777,3,3.0,3.0,,
+concrete,5,irf,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+concrete,5,irf,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+concrete,5,irf_superior,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+concrete,5,irf_superior,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+concrete,5,irf_inferior,dentro_do_metodo,subamostras,0.9666666666666668,190,20.0,20.0,,
+concrete,5,irf_inferior,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+concrete,5,irf_proj,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+concrete,5,irf_proj,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+concrete,5,ctrl_importancia,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+concrete,5,ctrl_importancia,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+concrete,5,ctrl_correlacao,dentro_do_metodo,subamostras,0.9350877192982456,190,20.0,20.0,,
+concrete,5,ctrl_correlacao,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+concrete,5,if_quant vs irf,entre_metodos,mesma subamostra,0.386904761904762,20,,,0.25,0.6666666666666666
+concrete,5,if_qual vs irf,entre_metodos,mesma subamostra,0.0444444444444444,20,,,0.0,0.1111111111111111
+concrete,5,if_quant vs if_qual,entre_metodos,mesma subamostra,0.1222222222222222,20,,,0.0,0.25
+concrete,5,if_quant vs ctrl_importancia,entre_metodos,mesma subamostra,0.4900793650793649,20,,,0.1111111111111111,0.6666666666666666
+concrete,5,if_qual vs ctrl_importancia,entre_metodos,mesma subamostra,0.0944444444444444,20,,,0.0,0.1111111111111111
+concrete,5,irf vs ctrl_importancia,entre_metodos,mesma subamostra,0.6666666666666665,20,,,0.6666666666666666,0.6666666666666666
+concrete,5,if_quant vs ctrl_correlacao,entre_metodos,mesma subamostra,0.0,20,,,0.0,0.0
+concrete,5,if_qual vs ctrl_correlacao,entre_metodos,mesma subamostra,0.0680555555555555,20,,,0.0,0.25
+concrete,5,irf vs ctrl_correlacao,entre_metodos,mesma subamostra,0.0,20,,,0.0,0.0
+concrete,5,ctrl_importancia vs ctrl_correlacao,entre_metodos,mesma subamostra,0.0,20,,,0.0,0.0
+airfoil,5,if_quant,dentro_do_metodo,subamostras,0.6807017543859651,190,20.0,20.0,,
+airfoil,5,if_quant,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+airfoil,5,if_qual,dentro_do_metodo,subamostras,0.936842105263158,190,20.0,20.0,,
+airfoil,5,if_qual,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+airfoil,5,irf,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+airfoil,5,irf,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+airfoil,5,irf_superior,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+airfoil,5,irf_superior,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+airfoil,5,irf_inferior,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+airfoil,5,irf_inferior,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+airfoil,5,irf_proj,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+airfoil,5,irf_proj,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+airfoil,5,ctrl_importancia,dentro_do_metodo,subamostras,1.0,190,20.0,20.0,,
+airfoil,5,ctrl_importancia,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+airfoil,5,ctrl_correlacao,dentro_do_metodo,subamostras,0.8017543859649123,190,20.0,20.0,,
+airfoil,5,ctrl_correlacao,dentro_do_metodo,sementes,1.0,3,3.0,3.0,,
+airfoil,5,if_quant vs irf,entre_metodos,mesma subamostra,0.240079365079365,20,,,0.1111111111111111,0.4285714285714285
+airfoil,5,if_qual vs irf,entre_metodos,mesma subamostra,0.4285714285714285,20,,,0.4285714285714285,0.4285714285714285
+airfoil,5,if_quant vs if_qual,entre_metodos,mesma subamostra,0.5,20,,,0.4285714285714285,0.6666666666666666
+airfoil,5,if_quant vs ctrl_importancia,entre_metodos,mesma subamostra,0.5357142857142858,20,,,0.4285714285714285,0.6666666666666666
+airfoil,5,if_qual vs ctrl_importancia,entre_metodos,mesma subamostra,0.6428571428571427,20,,,0.4285714285714285,0.6666666666666666
+airfoil,5,irf vs ctrl_importancia,entre_metodos,mesma subamostra,0.4285714285714285,20,,,0.4285714285714285,0.4285714285714285
+airfoil,5,if_quant vs ctrl_correlacao,entre_metodos,mesma subamostra,0.2986111111111111,20,,,0.1111111111111111,0.4285714285714285
+airfoil,5,if_qual vs ctrl_correlacao,entre_metodos,mesma subamostra,0.5238095238095238,20,,,0.4285714285714285,0.6666666666666666
+airfoil,5,irf vs ctrl_correlacao,entre_metodos,mesma subamostra,0.3660714285714286,20,,,0.25,0.4285714285714285
+airfoil,5,ctrl_importancia vs ctrl_correlacao,entre_metodos,mesma subamostra,0.4107142857142857,20,,,0.25,0.4285714285714285

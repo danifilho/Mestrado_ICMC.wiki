@@ -1,0 +1,13 @@
+controle,conjunto,lista,jaccard_medio,jaccard_min,jaccard_max
+ctrl_importancia,concrete,if_quant,0.3928571428571428,0.25,0.4285714285714285
+ctrl_importancia,concrete,if_qual,0.0222222222222222,0.0,0.1111111111111111
+ctrl_importancia,concrete,irf,0.6666666666666666,0.6666666666666666,0.6666666666666666
+ctrl_importancia,airfoil,if_quant,0.5238095238095238,0.4285714285714285,0.6666666666666666
+ctrl_importancia,airfoil,if_qual,0.6428571428571428,0.4285714285714285,0.6666666666666666
+ctrl_importancia,airfoil,irf,0.4285714285714285,0.4285714285714285,0.4285714285714285
+ctrl_correlacao,concrete,if_quant,0.0,0.0,0.0
+ctrl_correlacao,concrete,if_qual,0.1555555555555555,0.0,0.25
+ctrl_correlacao,concrete,irf,0.0,0.0,0.0
+ctrl_correlacao,airfoil,if_quant,0.3571428571428571,0.25,0.4285714285714285
+ctrl_correlacao,airfoil,if_qual,0.4345238095238095,0.25,0.6666666666666666
+ctrl_correlacao,airfoil,irf,0.4107142857142857,0.25,0.4285714285714285

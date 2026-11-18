@@ -48,3 +48,5 @@ Novas conversas devem ser incorporadas explicitamente à Wiki; este registro nã
 - [Drosophila S1 — guia detalhado das cinco figuras](Drosophila-S1-Guia-das-figuras)
 
 - [IF, iRF, RSRF e PRF — métodos, definições e resultados dos artigos](Algoritmos-IF-iRF-RSRF-PRF)
+
+- [Regressão em Concrete e Airfoil: RF, IF, iRF, RSRF, PRF e pares IF × iRF](Regressao-Concrete-Airfoil-IF-iRF-RSRF-PRF) — previsão em dois conjuntos reais e concordância das listas de pares; execução e documentação em 18/11/2026.

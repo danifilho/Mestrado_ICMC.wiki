@@ -1,0 +1,13 @@
+painel,conjunto,valor,ic95_inf,ic95_sup
+dif_if_irf_pct_rmse_rf,concrete,-5.763945371650972,-8.770029316557542,-2.7578614267444053
+jaccard_if_quant_irf,concrete,0.3571428571428571,,
+jaccard_if_qual_irf,concrete,0.0111111111111111,,
+estabilidade_if_quant,concrete,0.5880325814536341,,
+estabilidade_if_qual,concrete,0.6243107769423559,,
+estabilidade_irf,concrete,1.0,,
+dif_if_irf_pct_rmse_rf,airfoil,-41.09617749079797,-56.65887251734246,-25.53348246425347
+jaccard_if_quant_irf,airfoil,0.240079365079365,,
+jaccard_if_qual_irf,airfoil,0.4107142857142857,,
+estabilidade_if_quant,airfoil,0.6807017543859651,,
+estabilidade_if_qual,airfoil,0.936842105263158,,
+estabilidade_irf,airfoil,1.0,,

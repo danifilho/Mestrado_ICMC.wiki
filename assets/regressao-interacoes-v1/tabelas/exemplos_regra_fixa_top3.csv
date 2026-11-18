@@ -1,0 +1,5 @@
+conjunto,tipo,variavel_a,variavel_b,freq_if_quant,freq_irf,freq_sub_min
+concrete,compartilhado e estável,(nenhum par atende à regra),,,,
+concrete,priorizado de forma diferente,cement,blast_furnace_slag,0.0,1.0,
+airfoil,compartilhado e estável,frequency,length,1.0,1.0,1.0
+airfoil,priorizado de forma diferente,angle,length,0.0,1.0,

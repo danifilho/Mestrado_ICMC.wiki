@@ -1,0 +1,13 @@
+controle,conjunto,lista,jaccard_medio,jaccard_min,jaccard_max
+ctrl_importancia,concrete,if_quant,0.1,0.0,0.2
+ctrl_importancia,concrete,if_qual,0.0,0.0,0.0
+ctrl_importancia,concrete,irf,0.41,0.2,0.5
+ctrl_importancia,airfoil,if_quant,0.47,0.2,0.5
+ctrl_importancia,airfoil,if_qual,0.65,0.5,1.0
+ctrl_importancia,airfoil,irf,0.29,0.2,0.5
+ctrl_correlacao,concrete,if_quant,0.0,0.0,0.0
+ctrl_correlacao,concrete,if_qual,0.02,0.0,0.2
+ctrl_correlacao,concrete,irf,0.0,0.0,0.0
+ctrl_correlacao,airfoil,if_quant,0.21,0.0,0.5
+ctrl_correlacao,airfoil,if_qual,0.2,0.2,0.2
+ctrl_correlacao,airfoil,irf,0.2,0.2,0.2
