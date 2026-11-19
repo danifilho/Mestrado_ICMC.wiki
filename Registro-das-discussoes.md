@@ -87,3 +87,8 @@ A pedido do pesquisador, criada uma [página dedicada](Algoritmos-IF-iRF-RSRF-PR
 - **Pares:** IF e iRF concordaram pouco no top-3. A divergência entre métodos superou a variação dentro de cada um, e o iRF acompanhou o controle de importância individual.
 
 **Publicação:** a [página dedicada](Regressao-Concrete-Airfoil-IF-iRF-RSRF-PRF), com proveniência e caracterização dos dados, etapas com o código de cada uma, sete figuras explicadas, tabelas e limitações. Os artefatos estão em `assets/regressao-interacoes-v1/`. O código não foi commitado no repositório principal.
+
+
+## 19/11/2026 — Documentação integral do Piloto 7
+
+[Etapas 0 e 1, dados, outputs, figuras e código](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-7-Wright-Documentacao-integral). Inclui reprodução estatística, adaptação dos detectores, quatro figuras locais, quatro do artigo, atlas S1–S124, sensibilidade posterior de empates e plano A–D. Escala adiada para pós-qualificação. Código A–D localizado é preparatório; não há resultado final reivindicado. Históricos preservados.

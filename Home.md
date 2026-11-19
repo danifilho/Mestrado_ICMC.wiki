@@ -50,3 +50,12 @@ Novas conversas devem ser incorporadas explicitamente à Wiki; este registro nã
 - [IF, iRF, RSRF e PRF — métodos, definições e resultados dos artigos](Algoritmos-IF-iRF-RSRF-PRF)
 
 - [Regressão em Concrete e Airfoil: RF, IF, iRF, RSRF, PRF e pares IF × iRF](Regressao-Concrete-Airfoil-IF-iRF-RSRF-PRF) — previsão em dois conjuntos reais e concordância das listas de pares; execução e documentação em 18/11/2026.
+
+
+## Piloto 7 — Wright e régua global
+
+- [Documentação integral: Etapas 0 e 1](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-7-Wright-Documentacao-integral)
+- [Dados e dicionário de outputs](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-7-Dados-e-outputs)
+- [Figuras principais comentadas](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-7-Figuras-comentadas)
+- [Atlas S1–S124 de Wright](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-7-Atlas-Wright)
+- [Código e reprodução](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-7-Codigo-e-reproducao)
