@@ -1,6 +1,6 @@
 # Geometria, difusão e epistasia de ordem superior
 
-**Discussão e registro: 14/11/2026.** Fonte: conversa do pesquisador com o assistente; consulta dirigida a textos e metadados. Nenhum experimento executado nesta atualização. [Metadados, DOI e citações dos 17 artigos](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico).
+**Discussão e registro: 14/11/2026.** Fonte: conversa de trabalho do pesquisador; consulta dirigida a textos e metadados. Nenhum experimento executado nesta atualização. [Metadados, DOI e citações dos 17 artigos](https://github.com/danifilho/Mestrado_ICMC/wiki/Catalogo-bibliografico).
 
 ## Pergunta preservada
 

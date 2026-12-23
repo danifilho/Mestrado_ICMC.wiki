@@ -88,7 +88,7 @@ Consulta dirigida em 13/11/2026. Foram consultados trechos pertinentes dos texto
 
 ## Pendências
 
-Escolher resposta e distribuição de referência para o próximo estudo; definir a comparabilidade entre interações; especificar distâncias e critérios de estabilidade; separar evidência funcional de interpretação mecanística; determinar quais anotações ou experimentos permitirão validação biológica. As escolhas acima são propostas do assistente fundamentadas nas fontes, ainda sujeitas à decisão do pesquisador.
+Escolher resposta e distribuição de referência para o próximo estudo; definir a comparabilidade entre interações; especificar distâncias e critérios de estabilidade; separar evidência funcional de interpretação mecanística; determinar quais anotações ou experimentos permitirão validação biológica. As escolhas acima são propostas preliminares fundamentadas nas fontes, ainda sujeitas à decisão do pesquisador.
 
 ## Complemento de 13/11/2026 — O que significa estar perto?
 

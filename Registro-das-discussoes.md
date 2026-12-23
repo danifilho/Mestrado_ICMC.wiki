@@ -2,7 +2,7 @@
 
 ## 12 de novembro de 2026 — Pilotos 3 e 4
 
-Fonte: conversa **Análise crítica de interações**, identificador `6ac42a67-ec4c-83e8-9771-b6819d1deeb9`, e pacotes experimentais originais preservados localmente.
+Fonte: conversa de trabalho **Análise crítica de interações** e pacotes experimentais originais preservados localmente.
 
 Pergunta: padrões de transformação compartilhados permitem uma assinatura de interações, e sua organização hierárquica tem valor explicativo ou preditivo?
 
@@ -26,7 +26,7 @@ A discussão de novidade e literatura não foi auditada nesta consolidação. Os
 
 ## 12 de novembro de 2026 — Padrão permanente de documentação
 
-O pesquisador solicitou páginas dedicadas, datas, detalhes relevantes e citação de fontes para as discussões do mestrado. Registrado na [política de documentação](Politica-de-documentacao.md) e em `AGENTS.md`. Fonte: instrução direta no chat de documentação dos pilotos. A publicação da Wiki não implica monitoramento automático de outros chats.
+O pesquisador solicitou páginas dedicadas, datas, detalhes relevantes e citação de fontes para as discussões do mestrado. Registrado na [política de documentação](Politica-de-documentacao.md). Fonte: instrução direta do pesquisador, na conversa de documentação dos pilotos. A publicação da Wiki não implica registro automático de outras conversas.
 
 ## Foco atual — 12/11/2026
 

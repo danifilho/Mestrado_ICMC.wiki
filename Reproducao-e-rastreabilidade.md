@@ -4,7 +4,7 @@
 
 Relatórios, scripts, tabelas e figuras foram copiados da pasta local Mestrado_ICMC/experimentos. As matrizes `piloto3/resultados/assinaturas.npz` e `respostas.npz`, ausentes dessa pasta, foram recuperadas do pacote original Piloto_3_assinaturas.zip. O conteúdo experimental foi preservado. As páginas de índice e catálogo são novas.
 
-A leitura da conversa retornou apenas cinco turnos recentes, sem cursor para mensagens anteriores. Os arquivos locais completos complementam esse recorte, especialmente para o piloto 3. Não se afirma que todo o histórico da conversa tenha sido exportado.
+A leitura da conversa alcançou apenas o trecho recente, sem as mensagens anteriores. Os arquivos locais completos complementam esse recorte, especialmente para o piloto 3. Não se afirma que todo o histórico da conversa tenha sido exportado.
 
 ## Ambiente e execução
 

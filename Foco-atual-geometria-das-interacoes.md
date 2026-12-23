@@ -7,7 +7,7 @@
 
 Fonte primária desta decisão: conversa atual com Daniel, que pediu explicitamente para adotar e documentar esta ideia como foco atual. Trechos orientadores: “representação gráfica não bidimensional dos padrões de interação e transformação desses padrões” e “Mentalize essa ideia como foco atual do projeto e documente isso no github”.
 
-Foram consultados o README, o índice, o registro de discussões e a política deste repositório. O chat separado “Documentar testes dos pilotos 3 e 4” não foi integralmente recuperado; sua documentação publicada foi consultada. Este registro não representa execução de novos testes ou revisão nova da literatura.
+Foram consultados o README, o índice, o registro de discussões e a política deste repositório. A conversa separada “Documentar testes dos pilotos 3 e 4” não foi integralmente recuperada; sua documentação publicada foi consultada. Este registro não representa execução de novos testes ou revisão nova da literatura.
 
 ## Pergunta que permanece
 

@@ -29,7 +29,7 @@ As variáveis poderiam representar mutações, perturbações de genes ou fatore
 
 Com dados ruidosos e réplicas, estimaríamos primeiro a resposta média de cada combinação. Depois transformaríamos essa média. Transformar cada observação antes de calcular a média define outro objeto.
 
-**Fundamento:** Weinreich et al. (2013) trabalham com paisagens combinatoriamente completas para decompor seus efeitos. Essa é uma referência para começar com um problema controlado, não uma exigência universal para toda extensão futura. [gwern.net](https://gwern.net/doc/genetics/heritable/2013-weinrich.pdf?utm_source=chatgpt.com)
+**Fundamento:** Weinreich et al. (2013) trabalham com paisagens combinatoriamente completas para decompor seus efeitos. Essa é uma referência para começar com um problema controlado, não uma exigência universal para toda extensão futura. [gwern.net](https://gwern.net/doc/genetics/heritable/2013-weinrich.pdf)
 
 **2. Definir e calcular os componentes de interação**
 
@@ -46,7 +46,7 @@ Isso separaria a resposta em:
 
 O componente AB é uma função que descreve a contribuição conjunta atribuída a A e B depois de retirar as contribuições de ordem inferior, conforme as regras da decomposição.
 
-**Fundamento:** Lengerich et al. (2020) mostram por que precisamos dessas restrições: sem elas, efeitos podem ser redistribuídos entre termos sem alterar a previsão. A geometria seria ambígua se seus objetos não estivessem bem definidos. [proceedings.mlr.press](https://proceedings.mlr.press/v108/lengerich20a.html?utm_source=chatgpt.com)
+**Fundamento:** Lengerich et al. (2020) mostram por que precisamos dessas restrições: sem elas, efeitos podem ser redistribuídos entre termos sem alterar a previsão. A geometria seria ambígua se seus objetos não estivessem bem definidos. [proceedings.mlr.press](https://proceedings.mlr.press/v108/lengerich20a.html)
 
 Para variáveis binárias e pesos uniformes, a expansão de Walsh discutida por Weinreich oferece uma formulação relacionada. **Não precisamos tratar Walsh e fANOVA como dois detectores concorrentes.**
 
@@ -64,7 +64,7 @@ Isso exige comparar domínios compatíveis. Não podemos alinhar arbitrariamente
 
 Também precisamos começar comparando interações da mesma ordem: pares têm superfícies diferentes de trios. Misturar os dois sem uma representação adequada pode produzir grupos que refletem apenas a ordem.
 
-**Fundamento:** Beerenwinkel, Pachter e Sturmfels (2007) mostram como definir um objeto geométrico para caracterizar epistasia. **Nossa escolha de usar componentes de interação como pontos é diferente da deles**, que parte dos genótipos. Portanto, o artigo fundamenta o interesse da geometria, mas não fornece diretamente nossas coordenadas. [www3.stat.sinica.edu.tw](https://www3.stat.sinica.edu.tw/statistica/oldpdf/A17n43.pdf?utm_source=chatgpt.com)
+**Fundamento:** Beerenwinkel, Pachter e Sturmfels (2007) mostram como definir um objeto geométrico para caracterizar epistasia. **Nossa escolha de usar componentes de interação como pontos é diferente da deles**, que parte dos genótipos. Portanto, o artigo fundamenta o interesse da geometria, mas não fornece diretamente nossas coordenadas. [www3.stat.sinica.edu.tw](https://www3.stat.sinica.edu.tw/statistica/oldpdf/A17n43.pdf)
 
 **4. Aplicar uma família comum de transformações à resposta**
 
@@ -80,7 +80,7 @@ Por exemplo, alguns componentes podem diminuir juntos; outros podem conservar su
 
 A família Box–Cox usada no piloto é uma candidata, não uma escolha definitiva. Sua utilização depende do domínio da resposta, e ajustes para torná-la aplicável precisam ser registrados. Uma curva aprendida nos dados também seria possível, mas exigiria separar ajuste e avaliação.
 
-**Fundamento:** Otwinowski, McCandlish e Plotkin (2018) demonstram como uma não linearidade compartilhada sobre efeitos aditivos latentes pode explicar padrões extensos de epistasia. Isso justifica investigar explicações compartilhadas; **não demonstra que qualquer semelhança sob transformações identifique um mecanismo comum**. [openalex.org](https://openalex.org/works/W2790509526?utm_source=chatgpt.com)
+**Fundamento:** Otwinowski, McCandlish e Plotkin (2018) demonstram como uma não linearidade compartilhada sobre efeitos aditivos latentes pode explicar padrões extensos de epistasia. Isso justifica investigar explicações compartilhadas; **não demonstra que qualquer semelhança sob transformações identifique um mecanismo comum**. [openalex.org](https://openalex.org/works/W2790509526)
 
 **5. Separar magnitude e forma antes de definir proximidade**
 
@@ -115,7 +115,7 @@ Primeiro, precisamos de uma distância explícita entre superfícies comparávei
 3. Construir um operador de difusão.
 4. Obter distâncias e coordenadas que considerem a organização do conjunto.
 
-**Fundamento:** Coifman et al. (2005) fornecem esse caminho de afinidades locais para uma geometria multiescala. Aplicá-lo às nossas superfícies é uma adaptação proposta. [www.wisdom.weizmann.ac.il](https://www.wisdom.weizmann.ac.il/~nadler/Publications/bn12_pnas1.pdf?utm_source=chatgpt.com)
+**Fundamento:** Coifman et al. (2005) fornecem esse caminho de afinidades locais para uma geometria multiescala. Aplicá-lo às nossas superfícies é uma adaptação proposta. [www.wisdom.weizmann.ac.il](https://www.wisdom.weizmann.ac.il/~nadler/Publications/bn12_pnas1.pdf)
 
 Para estudar deformações, manteríamos a identidade de cada interação ao longo das transformações. Compararíamos mudanças nas distâncias e nas vizinhanças, além das trajetórias dos descritores.
 
@@ -130,7 +130,7 @@ Precisamos, porém, distinguir duas possibilidades:
 - Uma hierarquia de agrupamentos das interações.
 - Uma hierarquia de representações matemáticas em diferentes resoluções.
 
-**Diffusion wavelets**, de Coifman e Maggioni (2006), fundamenta especialmente a segunda. **Multiscale PHATE**, de Kuchroo et al. (2022), oferece um precedente aplicado para agrupamentos e visualizações multiescala. [www.math.ucdavis.edu](https://www.math.ucdavis.edu/~saito/data/diffgeomharm/ACHA-Special/diffusionwavelets.pdf?utm_source=chatgpt.com)
+**Diffusion wavelets**, de Coifman e Maggioni (2006), fundamenta especialmente a segunda. **Multiscale PHATE**, de Kuchroo et al. (2022), oferece um precedente aplicado para agrupamentos e visualizações multiescala. [www.math.ucdavis.edu](https://www.math.ucdavis.edu/~saito/data/diffgeomharm/ACHA-Special/diffusionwavelets.pdf)
 
 Ainda não escolhemos qual dessas construções será o algoritmo final. E a árvore precisa ser avaliada: se dois grupos se sobrepõem, uma estrutura de grupos exclusivos pode distorcer essa organização.
 
@@ -170,6 +170,6 @@ Os geradores incluiriam curvas globais, módulos separados, módulos sobrepostos
 
 Também precisamos de sistemas sem módulos e de casos em que mecanismos diferentes produzem observações indistinguíveis. Neles, não esperamos que o método invente uma distinção.
 
-**Fundamento experimental:** Weinreich et al. avaliam consequências de retirar componentes e reconstruir paisagens. A inspiração para nós é exigir que a representação preserve algo relevante, além de produzir agrupamentos visualmente convincentes. [gwern.net](https://gwern.net/doc/genetics/heritable/2013-weinrich.pdf?utm_source=chatgpt.com)
+**Fundamento experimental:** Weinreich et al. avaliam consequências de retirar componentes e reconstruir paisagens. A inspiração para nós é exigir que a representação preserve algo relevante, além de produzir agrupamentos visualmente convincentes. [gwern.net](https://gwern.net/doc/genetics/heritable/2013-weinrich.pdf)
 
 **A contribuição que estamos tentando demonstrar é esta:** uma geometria das interações, acompanhada sob transformações da resposta, pode revelar regularidades coletivas úteis que não aparecem nas intensidades isoladas. A árvore é uma candidata para organizar essas regularidades. Se ela distorcer a geometria, ou se as trajetórias não acrescentarem informação à escala inicial, isso precisa aparecer como resultado — sem trocar a pergunta apenas para obter uma figura favorável.

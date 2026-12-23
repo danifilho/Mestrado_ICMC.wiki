@@ -32,7 +32,7 @@ Usar datas do usuário no fuso America/Sao_Paulo. Sementes que parecem datas nã
 
 O repositório está público por decisão do usuário. Não incluir credenciais ou dados pessoais desnecessários. Manter cópia das páginas em `wiki/` no repositório principal e publicar a versão correspondente na Wiki nativa. Conferir links, arquivos e leitura remota após publicar.
 
-Esta política registra a preferência persistente do projeto; não instala monitoramento nem sincronização automática de todas as conversas. O registro depende de acesso à conversa e às fontes. Conversas não consultadas não devem ser declaradas documentadas. Agentes que trabalharem neste repositório devem ler `AGENTS.md` e esta política.
+Esta política registra a preferência persistente do projeto; não instala monitoramento nem sincronização automática de todas as conversas. O registro depende de acesso à conversa e às fontes. Conversas não consultadas não devem ser declaradas documentadas. Quem trabalhar neste repositório deve ler esta política.
 
 ## Histórico
 
