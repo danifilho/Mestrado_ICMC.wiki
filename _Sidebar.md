@@ -33,3 +33,5 @@
 - [Código e reprodução](https://github.com/danifilho/Mestrado_ICMC/wiki/Piloto-7-Codigo-e-reproducao)
 
 - [Seleção arbórea, auditoria e protocolo prospectivo](https://github.com/danifilho/Mestrado_ICMC/wiki/Selecao-arborea-e-protocolo)
+
+- [Revisão de escopo: protocolo, busca e triagem](https://github.com/danifilho/Mestrado_ICMC/wiki/Revisao-de-escopo)

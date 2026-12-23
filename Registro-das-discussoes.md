@@ -97,3 +97,8 @@ A pedido do pesquisador, criada uma [página dedicada](Algoritmos-IF-iRF-RSRF-PR
 ## 23/11/2026 — Seleção arbórea e auditoria prospectiva
 
 [Critérios, mapa de 59 registros, auditoria de sete procedimentos, custos e congelamento documental](https://github.com/danifilho/Mestrado_ICMC/wiki/Selecao-arborea-e-protocolo). As verificações técnicas passaram nos dois tamanhos. Seleção operacional delimitada, com pendências bibliográficas explícitas. Prioridade aos padrões dos autores; orçamento ainda por definir. Nenhuma nova avaliação científica executada.
+
+
+## 23/12/2026 — Revisão de escopo: protocolo, busca e lotes de triagem
+
+Criada a [página dedicada](https://github.com/danifilho/Mestrado_ICMC/wiki/Revisao-de-escopo). Registra as decisões de 16 a 23/12/2026, as três versões da string, a busca em quatro bases (1.908 registros, 1.043 únicos) e nos anais de cinco conferências (469 novos), e os critérios I1–I3 e E1–E9. Scripts, strings e metadados dos 1.512 registros estão em `revisao-escopo/`; resumos e exportações das bases não foram publicados. Nenhum artigo foi triado.
